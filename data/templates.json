@@ -1,0 +1,3877 @@
+{
+  "common": {
+    "theme": {
+      "fonts": {
+        "primary": "var(--font-manrope)",
+        "display": "var(--font-cormorant)"
+      }
+    },
+    "metadata": {
+      "title": "Voyara | Tailor-Made Tours, Holidays & Travel Planning",
+      "description": "Voyara plans tailor-made holidays across India and the world: hand-picked hotels, guided tours, honeymoons, family trips and adventure journeys, with a travel expert beside you from the first idea to the flight home.",
+      "lang": "en",
+      "siteName": "Voyara Tours & Travels"
+    },
+    "globalUI": {
+      "breadcrumbLabel": "Breadcrumb",
+      "breadcrumbImage": "/images/common/breadcrumb-mountain-road.webp",
+      "breadcrumbImageAlt": "A winding road through green mountains under a soft evening sky",
+      "breadcrumbSeparatorIcon": "PiCaretRightBold"
+    },
+    "company": {
+      "logo": "/images/logo/voyara-logo.png",
+      "logoLight": "/images/logo/voyara-logo-light.png",
+      "logoAlt": "Voyara Tours & Travels",
+      "logoWidth": 1184,
+      "logoHeight": 368,
+      "contactItems": [
+        {
+          "id": "phone",
+          "icon": "PiPhoneCall",
+          "title": "Call our experts",
+          "lines": [
+            "+91 98110 24680"
+          ],
+          "url": "tel:+919811024680"
+        },
+        {
+          "id": "email",
+          "icon": "PiEnvelopeSimple",
+          "title": "Write to us",
+          "lines": [
+            "hello@voyara.in"
+          ],
+          "url": "mailto:hello@voyara.in"
+        },
+        {
+          "id": "address",
+          "icon": "PiMapPin",
+          "title": "Visit our studio",
+          "lines": [
+            "4th Floor, Regal Building,",
+            "Connaught Place, New Delhi 110001"
+          ],
+          "url": "https://maps.google.com/?q=Connaught+Place+New+Delhi"
+        },
+        {
+          "id": "hours",
+          "icon": "PiClock",
+          "title": "Opening hours",
+          "lines": [
+            "Mon to Sat: 9:30 am to 7:00 pm",
+            "Sunday: on call for travellers"
+          ]
+        }
+      ]
+    },
+    "aboutBreadcrumb": {
+      "title": "About Us",
+      "seo": {
+        "title": "About Us",
+        "description": "Meet Voyara: travel experts planning tailor-made journeys across India and the world since 2011."
+      },
+      "paths": [
+        {
+          "id": "home",
+          "label": "Home",
+          "url": "/"
+        },
+        {
+          "id": "about-us",
+          "label": "About Us"
+        }
+      ]
+    },
+    "toursBreadcrumb": {
+      "title": "Tour Packages",
+      "seo": {
+        "title": "Tour Packages",
+        "description": "Browse Voyara's tour packages: beach holidays, mountain adventures, culture trips, luxury escapes and safaris, with prices per person."
+      },
+      "paths": [
+        {
+          "id": "home",
+          "label": "Home",
+          "url": "/"
+        },
+        {
+          "id": "tours",
+          "label": "Tour Packages"
+        }
+      ]
+    },
+    "tourDetailBreadcrumb": {
+      "title": "Tour Details",
+      "seo": {
+        "title": "Swiss Alps & Lakes Escape",
+        "description": "Eight days through Lucerne, Interlaken and Zermatt by scenic train, with handpicked hotels and a Voyara expert on call."
+      },
+      "paths": [
+        {
+          "id": "home",
+          "label": "Home",
+          "url": "/"
+        },
+        {
+          "id": "tours",
+          "label": "Tours",
+          "url": "/tours"
+        },
+        {
+          "id": "tour-details",
+          "label": "Tour Details"
+        }
+      ]
+    },
+    "servicesBreadcrumb": {
+      "title": "Our Services",
+      "seo": {
+        "title": "Services",
+        "description": "Flights, hotels, visas, cruises, road trips, guided tours, insurance and honeymoons: everything a trip needs, arranged by Voyara."
+      },
+      "paths": [
+        {
+          "id": "home",
+          "label": "Home",
+          "url": "/"
+        },
+        {
+          "id": "services",
+          "label": "Our Services"
+        }
+      ]
+    },
+    "serviceDetailBreadcrumb": {
+      "title": "Flight Booking",
+      "seo": {
+        "title": "Flight Booking",
+        "description": "Smart fares, good seats and quick changes: how Voyara books flights for holidays, honeymoons and group trips."
+      },
+      "paths": [
+        {
+          "id": "home",
+          "label": "Home",
+          "url": "/"
+        },
+        {
+          "id": "services",
+          "label": "Services",
+          "url": "/services"
+        },
+        {
+          "id": "service-details",
+          "label": "Flight Booking"
+        }
+      ]
+    },
+    "experiencesBreadcrumb": {
+      "title": "Travel Experiences",
+      "seo": {
+        "title": "Travel Experiences",
+        "description": "Spiritual journeys, adventures, family holidays, safaris, culture trips and luxury escapes: find the kind of journey that fits you."
+      },
+      "paths": [
+        {
+          "id": "home",
+          "label": "Home",
+          "url": "/"
+        },
+        {
+          "id": "experiences",
+          "label": "Travel Experiences"
+        }
+      ]
+    },
+    "hotelsBreadcrumb": {
+      "title": "Hotels & Stays",
+      "seo": {
+        "title": "Hotels & Stays",
+        "description": "Overwater villas, heritage palaces, mountain lodges and desert camps, each one checked by the Voyara team."
+      },
+      "paths": [
+        {
+          "id": "home",
+          "label": "Home",
+          "url": "/"
+        },
+        {
+          "id": "hotels",
+          "label": "Hotels & Stays"
+        }
+      ]
+    },
+    "galleryBreadcrumb": {
+      "title": "Travel Gallery",
+      "seo": {
+        "title": "Travel Gallery",
+        "description": "Photos from Voyara travellers: mountains, coastlines, old cities and wild places from trips we planned."
+      },
+      "paths": [
+        {
+          "id": "home",
+          "label": "Home",
+          "url": "/"
+        },
+        {
+          "id": "gallery",
+          "label": "Travel Gallery"
+        }
+      ]
+    },
+    "teamBreadcrumb": {
+      "title": "Our Team",
+      "seo": {
+        "title": "Our Team",
+        "description": "Meet the Voyara travel experts who plan your trips, each a specialist in the regions they have travelled most."
+      },
+      "paths": [
+        {
+          "id": "home",
+          "label": "Home",
+          "url": "/"
+        },
+        {
+          "id": "team",
+          "label": "Our Team"
+        }
+      ]
+    },
+    "testimonialsBreadcrumb": {
+      "title": "Traveller Reviews",
+      "seo": {
+        "title": "Traveller Reviews",
+        "description": "Read what travellers say about their Voyara holidays, rated 4.9 out of 5 from more than 3,200 reviews."
+      },
+      "paths": [
+        {
+          "id": "home",
+          "label": "Home",
+          "url": "/"
+        },
+        {
+          "id": "testimonials",
+          "label": "Traveller Reviews"
+        }
+      ]
+    },
+    "faqBreadcrumb": {
+      "title": "Questions & Answers",
+      "seo": {
+        "title": "FAQ",
+        "description": "Answers about booking with Voyara, payments, visas, changes and what happens while you travel."
+      },
+      "paths": [
+        {
+          "id": "home",
+          "label": "Home",
+          "url": "/"
+        },
+        {
+          "id": "faq",
+          "label": "Questions & Answers"
+        }
+      ]
+    },
+    "blogBreadcrumb": {
+      "title": "Travel Journal",
+      "seo": {
+        "title": "Travel Journal",
+        "description": "Stories, guides and tips from the Voyara team: what to pack, where to eat and how to see more on every trip."
+      },
+      "paths": [
+        {
+          "id": "home",
+          "label": "Home",
+          "url": "/"
+        },
+        {
+          "id": "blog",
+          "label": "Travel Journal"
+        }
+      ]
+    },
+    "blogDetailBreadcrumb": {
+      "title": "Journal Story",
+      "seo": {
+        "title": "How to Pack Light for Two Weeks Away",
+        "description": "A Voyara travel expert's guide to packing one carry-on for a two-week trip, with a list you can copy."
+      },
+      "paths": [
+        {
+          "id": "home",
+          "label": "Home",
+          "url": "/"
+        },
+        {
+          "id": "blog",
+          "label": "Journal",
+          "url": "/blog"
+        },
+        {
+          "id": "blog-details",
+          "label": "Journal Story"
+        }
+      ]
+    },
+    "contactBreadcrumb": {
+      "title": "Contact Us",
+      "seo": {
+        "title": "Contact Us",
+        "description": "Call, write or visit Voyara in Connaught Place, New Delhi. Our travel experts reply within one working day."
+      },
+      "paths": [
+        {
+          "id": "home",
+          "label": "Home",
+          "url": "/"
+        },
+        {
+          "id": "contact-us",
+          "label": "Contact Us"
+        }
+      ]
+    },
+    "bookNowBreadcrumb": {
+      "title": "Book Your Tour",
+      "seo": {
+        "title": "Book Now",
+        "description": "Book a Voyara tour: choose your trip, date and guests, and a travel expert confirms the details within a day."
+      },
+      "paths": [
+        {
+          "id": "home",
+          "label": "Home",
+          "url": "/"
+        },
+        {
+          "id": "book-now",
+          "label": "Book Your Tour"
+        }
+      ]
+    },
+    "howItWorksBreadcrumb": {
+      "title": "How It Works",
+      "seo": {
+        "title": "How It Works",
+        "description": "From the first call to the flight home: how planning and booking a trip with Voyara works, step by step."
+      },
+      "paths": [
+        {
+          "id": "home",
+          "label": "Home",
+          "url": "/"
+        },
+        {
+          "id": "how-it-works",
+          "label": "How It Works"
+        }
+      ]
+    },
+    "careersBreadcrumb": {
+      "title": "Careers",
+      "seo": {
+        "title": "Careers",
+        "description": "Work with Voyara: open roles for travel designers, sales and operations people who love planning great journeys."
+      },
+      "paths": [
+        {
+          "id": "home",
+          "label": "Home",
+          "url": "/"
+        },
+        {
+          "id": "careers",
+          "label": "Careers"
+        }
+      ]
+    },
+    "travelGuideBreadcrumb": {
+      "title": "Travel Guide",
+      "seo": {
+        "title": "Travel Guide",
+        "description": "Practical advice before you fly: packing, visas and documents, money, health and safety, and local customs."
+      },
+      "paths": [
+        {
+          "id": "home",
+          "label": "Home",
+          "url": "/"
+        },
+        {
+          "id": "travel-guide",
+          "label": "Travel Guide"
+        }
+      ]
+    },
+    "privacyPolicyBreadcrumb": {
+      "title": "Privacy Policy",
+      "seo": {
+        "title": "Privacy Policy",
+        "description": "How Voyara collects, uses and protects the personal details you share when you plan or book a trip."
+      },
+      "paths": [
+        {
+          "id": "home",
+          "label": "Home",
+          "url": "/"
+        },
+        {
+          "id": "privacy-policy",
+          "label": "Privacy Policy"
+        }
+      ]
+    },
+    "termsAndConditionsBreadcrumb": {
+      "title": "Terms & Conditions",
+      "seo": {
+        "title": "Terms & Conditions",
+        "description": "The terms that apply when you book a tour, a hotel or any travel service with Voyara."
+      },
+      "paths": [
+        {
+          "id": "home",
+          "label": "Home",
+          "url": "/"
+        },
+        {
+          "id": "terms-and-conditions",
+          "label": "Terms & Conditions"
+        }
+      ]
+    },
+    "cancellationPolicyBreadcrumb": {
+      "title": "Cancellation Policy",
+      "seo": {
+        "title": "Cancellation Policy",
+        "description": "Voyara's cancellation and refund rules for tours, hotels and flights, and how to change a booking."
+      },
+      "paths": [
+        {
+          "id": "home",
+          "label": "Home",
+          "url": "/"
+        },
+        {
+          "id": "cancellation-policy",
+          "label": "Cancellation Policy"
+        }
+      ]
+    },
+    "sitemapBreadcrumb": {
+      "title": "Sitemap",
+      "seo": {
+        "title": "Sitemap",
+        "description": "Every page of the Voyara website in one place."
+      },
+      "paths": [
+        {
+          "id": "home",
+          "label": "Home",
+          "url": "/"
+        },
+        {
+          "id": "sitemap",
+          "label": "Sitemap"
+        }
+      ]
+    },
+    "Footer": {
+      "description": "Tailor-made holidays across India and the world since 2011. Our travel experts plan every route, hotel and transfer, and stay a call away until you are home.",
+      "socialLabel": "Voyara on social media",
+      "socialLinks": [
+        {
+          "id": "instagram",
+          "icon": "PiInstagramLogo",
+          "label": "Instagram",
+          "url": "https://www.instagram.com/"
+        },
+        {
+          "id": "facebook",
+          "icon": "PiFacebookLogo",
+          "label": "Facebook",
+          "url": "https://www.facebook.com/"
+        },
+        {
+          "id": "youtube",
+          "icon": "PiYoutubeLogo",
+          "label": "YouTube",
+          "url": "https://www.youtube.com/"
+        },
+        {
+          "id": "x",
+          "icon": "PiXLogo",
+          "label": "X",
+          "url": "https://x.com/"
+        }
+      ],
+      "extraLinks": [
+        {
+          "id": "team",
+          "label": "Our Team",
+          "url": "/team"
+        },
+        {
+          "id": "testimonials",
+          "label": "Reviews",
+          "url": "/testimonials"
+        },
+        {
+          "id": "how-it-works",
+          "label": "How It Works",
+          "url": "/how-it-works"
+        },
+        {
+          "id": "careers",
+          "label": "Careers",
+          "url": "/careers"
+        },
+        {
+          "id": "faq",
+          "label": "FAQ",
+          "url": "/faq"
+        }
+      ],
+      "linkGroups": [
+        {
+          "id": "explore",
+          "title": "Explore",
+          "linkIds": [
+            "about-us",
+            "tours",
+            "services",
+            "hotels",
+            "blog",
+            "contact-us"
+          ]
+        },
+        {
+          "id": "company",
+          "title": "Company",
+          "linkIds": [
+            "team",
+            "testimonials",
+            "how-it-works",
+            "careers",
+            "gallery",
+            "faq"
+          ]
+        },
+        {
+          "id": "services",
+          "title": "Our Services",
+          "linkIds": [
+            "flight-booking",
+            "hotel-booking",
+            "visa-assistance",
+            "cruise-holidays",
+            "road-trips",
+            "guided-tours"
+          ]
+        }
+      ],
+      "contactTitle": "Get in Touch",
+      "contactIds": [
+        "phone",
+        "email",
+        "address"
+      ],
+      "bottomLinks": [
+        {
+          "id": "privacy-policy",
+          "label": "Privacy Policy",
+          "url": "/privacy-policy"
+        },
+        {
+          "id": "terms-and-conditions",
+          "label": "Terms & Conditions",
+          "url": "/terms-and-conditions"
+        },
+        {
+          "id": "cancellation-policy",
+          "label": "Cancellation Policy",
+          "url": "/cancellation-policy"
+        },
+        {
+          "id": "sitemap",
+          "label": "Sitemap",
+          "url": "/sitemap"
+        }
+      ],
+      "copyrightText": "© 2026 Voyara Tours & Travels. All rights reserved.",
+      "poweredBy": {
+        "text": "Powered by",
+        "label": "Lestow",
+        "url": "https://lestow.com"
+      }
+    }
+  },
+  "categories": {
+    "TravelTourism": {
+      "sections": {
+        "Header": {
+          "variants": {
+            "TravelHeader1": {
+              "logoUrl": "/",
+              "homeLabel": "Voyara home",
+              "mainNavLabel": "Main menu",
+              "mobileNavLabel": "Menu",
+              "openMenuLabel": "Open menu",
+              "closeMenuLabel": "Close menu",
+              "navLinks": [
+                {
+                  "id": "home",
+                  "label": "Home",
+                  "url": "/"
+                },
+                {
+                  "id": "about-us",
+                  "label": "About",
+                  "url": "/about-us"
+                },
+                {
+                  "id": "tours",
+                  "label": "Tours",
+                  "url": "/tours"
+                },
+                {
+                  "id": "services",
+                  "label": "Services",
+                  "url": "/services"
+                },
+                {
+                  "id": "hotels",
+                  "label": "Hotels",
+                  "url": "/hotels"
+                },
+                {
+                  "id": "gallery",
+                  "label": "Gallery",
+                  "url": "/gallery"
+                },
+                {
+                  "id": "blog",
+                  "label": "Journal",
+                  "url": "/blog"
+                },
+                {
+                  "id": "contact-us",
+                  "label": "Contact",
+                  "url": "/contact-us"
+                }
+              ],
+              "buttonText": "Book Your Tour",
+              "buttonUrl": "/book-now",
+              "topBar": {
+                "items": [
+                  {
+                    "id": "phone",
+                    "icon": "PiPhoneCall",
+                    "text": "+91 98110 24680",
+                    "url": "tel:+919811024680"
+                  },
+                  {
+                    "id": "email",
+                    "icon": "PiEnvelopeSimple",
+                    "text": "hello@voyara.in",
+                    "url": "mailto:hello@voyara.in"
+                  },
+                  {
+                    "id": "hours",
+                    "icon": "PiClock",
+                    "text": "Mon to Sat, 9:30 am to 7:00 pm"
+                  }
+                ],
+                "linkText": "Book a Tour",
+                "linkUrl": "/book-now",
+                "linkIcon": "PiSuitcaseRolling"
+              }
+            }
+          }
+        },
+        "Hero": {
+          "variants": {
+            "TravelHero1": {
+              "label": "Tailor-made journeys since 2011",
+              "slides": [
+                {
+                  "id": "maldives",
+                  "title": "Wake up where the",
+                  "titleHighlight": "ocean begins",
+                  "text": "Overwater villas, private sandbanks and reefs right below your deck. We plan every transfer, so the only thing left is the view.",
+                  "place": "Maldives",
+                  "image": "/images/hero/maldives-overwater.webp",
+                  "imageAlt": "Overwater villas on a turquoise lagoon in the Maldives"
+                },
+                {
+                  "id": "switzerland",
+                  "title": "Alpine lakes, glacier trains,",
+                  "titleHighlight": "slow mornings",
+                  "text": "Lucerne to Zermatt by panoramic rail, with lakeside hotels and a mountain lunch planned for each clear day.",
+                  "place": "Switzerland",
+                  "image": "/images/hero/swiss-alps-lake.webp",
+                  "imageAlt": "A calm alpine lake below snowy peaks in Switzerland"
+                },
+                {
+                  "id": "cappadocia",
+                  "title": "Rise with the balloons over",
+                  "titleHighlight": "Cappadocia",
+                  "text": "Cave hotels, sunrise flights and valley walks in central Turkey, planned around the calmest mornings of the season.",
+                  "place": "Cappadocia",
+                  "image": "/images/hero/cappadocia-balloons.webp",
+                  "imageAlt": "Hot air balloons over the valleys of Cappadocia at sunrise"
+                }
+              ],
+              "primaryButton": {
+                "text": "Explore Tours",
+                "url": "/tours"
+              },
+              "secondaryButton": {
+                "text": "Book Your Tour",
+                "url": "/book-now"
+              },
+              "previousLabel": "Previous slide",
+              "nextLabel": "Next slide",
+              "showLabel": "Show slide {number}",
+              "search": {
+                "label": "Find a tour",
+                "destination": {
+                  "label": "Where to",
+                  "placeholder": "Any destination",
+                  "icon": "PiMapPin"
+                },
+                "tourType": {
+                  "label": "Kind of tour",
+                  "placeholder": "Any kind",
+                  "icon": "PiCompass"
+                },
+                "date": {
+                  "label": "When",
+                  "placeholder": "Pick the month you want to travel",
+                  "icon": "PiCalendarBlank"
+                },
+                "guests": {
+                  "label": "Travellers",
+                  "icon": "PiUsersThree"
+                },
+                "guestOptions": [
+                  "1 traveller",
+                  "2 travellers",
+                  "3 travellers",
+                  "4 travellers",
+                  "5+ travellers"
+                ],
+                "buttonText": "Search",
+                "buttonUrl": "/tours"
+              }
+            }
+          }
+        },
+        "AboutUs": {
+          "variants": {
+            "TravelAboutUs1": {
+              "label": "About Voyara",
+              "title": "Journeys planned by people",
+              "titleHighlight": "who have been there",
+              "text": "We started in 2011 with one desk in Connaught Place and a simple idea: plan every trip as if a friend were taking it. Today our experts design more than 4,000 journeys a year, and we still check every hotel ourselves.",
+              "primaryImage": "/images/about/traveller-with-map.webp",
+              "primaryImageAlt": "A traveller reading a map on a mountain trail",
+              "secondaryImage": "/images/about/couple-hill-walk.webp",
+              "secondaryImageAlt": "A couple walking hand in hand on a green hill",
+              "badge": {
+                "value": "15+",
+                "label": "Years of travel"
+              },
+              "points": [
+                "Every itinerary made to measure",
+                "Hotels visited by our team",
+                "One expert from start to finish",
+                "24/7 help while you travel"
+              ],
+              "buttonText": "More About Us",
+              "buttonUrl": "/about-us",
+              "founder": {
+                "name": "Ananya Mehra",
+                "role": "Founder & Head of Journeys"
+              }
+            }
+          }
+        },
+        "Tours": {
+          "variants": {
+            "TravelTours1": {
+              "label": "Popular tours",
+              "title": "Tour packages",
+              "titleHighlight": "loved this season",
+              "detailsText": "View tour details",
+              "daysLabel": "{days} Days / {nights} Nights",
+              "groupLabel": "Max {size}",
+              "fromLabel": "From",
+              "perPersonLabel": "per person",
+              "currency": "₹",
+              "filterLabel": "Filter tours by kind",
+              "allLabel": "All Tours",
+              "filters": [
+                {
+                  "id": "beach",
+                  "label": "Beaches & Islands"
+                },
+                {
+                  "id": "adventure",
+                  "label": "Mountains & Adventure"
+                },
+                {
+                  "id": "culture",
+                  "label": "Culture & Heritage"
+                },
+                {
+                  "id": "luxury",
+                  "label": "Luxury Escapes"
+                },
+                {
+                  "id": "wildlife",
+                  "label": "Wildlife & Safari"
+                }
+              ],
+              "buttonText": "View All Tours",
+              "buttonUrl": "/tours",
+              "items": [
+                {
+                  "id": "swiss-alps",
+                  "title": "Swiss Alps & Lakes Escape",
+                  "location": "Lucerne, Switzerland",
+                  "category": "luxury",
+                  "image": "/images/tours/swiss-lake-castle.webp",
+                  "imageAlt": "A castle on the shore of a Swiss lake below the Alps",
+                  "days": 8,
+                  "groupSize": 12,
+                  "price": 189999,
+                  "oldPrice": 209999,
+                  "url": "/tours/tour-details"
+                },
+                {
+                  "id": "bali-waterfalls",
+                  "title": "Bali Waterfalls & Rice Terraces",
+                  "location": "Ubud, Bali",
+                  "category": "beach",
+                  "image": "/images/tours/bali-waterfall-pool.webp",
+                  "imageAlt": "A waterfall falling into a jungle pool in Bali",
+                  "days": 7,
+                  "groupSize": 14,
+                  "price": 62999,
+                  "oldPrice": 69999,
+                  "url": "/tours/tour-details"
+                },
+                {
+                  "id": "kerala-backwaters",
+                  "title": "Kerala Backwaters by Houseboat",
+                  "location": "Alleppey, Kerala",
+                  "category": "culture",
+                  "image": "/images/tours/kerala-houseboat.webp",
+                  "imageAlt": "A houseboat on the palm-lined Kerala backwaters",
+                  "days": 6,
+                  "groupSize": 10,
+                  "price": 28499,
+                  "oldPrice": 32999,
+                  "url": "/tours/tour-details"
+                },
+                {
+                  "id": "ladakh-road-trip",
+                  "title": "Ladakh on a Royal Enfield",
+                  "location": "Leh, Ladakh",
+                  "category": "adventure",
+                  "image": "/images/tours/ladakh-bike-road.webp",
+                  "imageAlt": "Motorbikes on a mountain road in Ladakh",
+                  "days": 9,
+                  "groupSize": 16,
+                  "price": 46999,
+                  "url": "/tours/tour-details"
+                },
+                {
+                  "id": "dubai-nights",
+                  "title": "Dubai Skyline & Desert Nights",
+                  "location": "Dubai, UAE",
+                  "category": "luxury",
+                  "image": "/images/tours/dubai-burj-al-arab.webp",
+                  "imageAlt": "The Burj Al Arab hotel on the Dubai coast",
+                  "days": 5,
+                  "groupSize": 18,
+                  "price": 54999,
+                  "url": "/tours/tour-details"
+                },
+                {
+                  "id": "kyoto-blossoms",
+                  "title": "Kyoto Temples & Cherry Blossoms",
+                  "location": "Kyoto, Japan",
+                  "category": "culture",
+                  "image": "/images/tours/kyoto-torii-gates.webp",
+                  "imageAlt": "A path through red torii gates in Kyoto",
+                  "days": 8,
+                  "groupSize": 12,
+                  "price": 164999,
+                  "oldPrice": 179999,
+                  "url": "/tours/tour-details"
+                },
+                {
+                  "id": "santorini-sunsets",
+                  "title": "Santorini Sunsets & Greek Islands",
+                  "location": "Santorini, Greece",
+                  "category": "beach",
+                  "image": "/images/tours/santorini-village.webp",
+                  "imageAlt": "A white village on the cliffs of Santorini",
+                  "days": 7,
+                  "groupSize": 14,
+                  "price": 142999,
+                  "url": "/tours/tour-details"
+                },
+                {
+                  "id": "ha-long-cruise",
+                  "title": "Vietnam & Ha Long Bay Cruise",
+                  "location": "Ha Long Bay, Vietnam",
+                  "category": "beach",
+                  "image": "/images/tours/ha-long-bay.webp",
+                  "imageAlt": "Limestone islands rising from Ha Long Bay",
+                  "days": 6,
+                  "groupSize": 16,
+                  "price": 74999,
+                  "oldPrice": 82999,
+                  "url": "/tours/tour-details"
+                },
+                {
+                  "id": "kenya-safari",
+                  "title": "Kenya Safari: Amboseli & Masai Mara",
+                  "location": "Masai Mara, Kenya",
+                  "category": "wildlife",
+                  "image": "/images/tours/kenya-elephants.webp",
+                  "imageAlt": "Elephants walking across the savannah in Kenya",
+                  "days": 7,
+                  "groupSize": 8,
+                  "price": 224999,
+                  "url": "/tours/tour-details"
+                }
+              ]
+            },
+            "TravelTours2": {
+              "label": "Our tour packages",
+              "title": "Every trip,",
+              "titleHighlight": "fully arranged",
+              "text": "Hotels, transfers, guides and the best seats on the scenic trains, all in one price per person. Pick a kind of trip to narrow it down.",
+              "detailsText": "View tour details",
+              "daysLabel": "{days} Days / {nights} Nights",
+              "groupLabel": "Max {size}",
+              "fromLabel": "From",
+              "perPersonLabel": "per person",
+              "currency": "₹",
+              "filterLabel": "Filter tours by kind",
+              "allLabel": "All Tours",
+              "pagination": {
+                "label": "Pages",
+                "previousLabel": "Previous page",
+                "nextLabel": "Next page",
+                "pageLabel": "Page {page}"
+              }
+            },
+            "TravelTours3": {
+              "label": "You may also like",
+              "title": "More journeys",
+              "titleHighlight": "worth taking",
+              "detailsText": "View tour details",
+              "daysLabel": "{days} Days / {nights} Nights",
+              "groupLabel": "Max {size}",
+              "fromLabel": "From",
+              "perPersonLabel": "per person",
+              "currency": "₹",
+              "tourIds": [
+                "bali-waterfalls",
+                "santorini-sunsets",
+                "kyoto-blossoms"
+              ]
+            }
+          }
+        },
+        "Stats": {
+          "variants": {
+            "TravelStats1": {
+              "image": "/images/common/stats-palm-coast.webp",
+              "imageAlt": "Palm trees along a quiet tropical coast seen from above",
+              "items": [
+                {
+                  "id": "years",
+                  "icon": "PiCompass",
+                  "value": 15,
+                  "suffix": "+",
+                  "label": "Years of planning journeys"
+                },
+                {
+                  "id": "travellers",
+                  "icon": "PiUsersThree",
+                  "value": 48000,
+                  "suffix": "+",
+                  "label": "Happy travellers"
+                },
+                {
+                  "id": "destinations",
+                  "icon": "PiGlobeHemisphereEast",
+                  "value": 120,
+                  "suffix": "+",
+                  "label": "Destinations covered"
+                },
+                {
+                  "id": "partners",
+                  "icon": "PiHandshake",
+                  "value": 350,
+                  "suffix": "+",
+                  "label": "Hotels & partners we trust"
+                }
+              ]
+            }
+          }
+        },
+        "Why": {
+          "variants": {
+            "TravelWhy1": {
+              "label": "Why travel with us",
+              "title": "The small things that make",
+              "titleHighlight": "a big trip easy",
+              "text": "Good holidays are made of details: the room with the view, the guide who speaks your language, the car waiting when the flight lands late.",
+              "image": "/images/about/hiker-golden-hour.webp",
+              "imageAlt": "A hiker on a mountain ridge in golden evening light",
+              "badge": {
+                "icon": "PiHeadset",
+                "value": "24/7",
+                "label": "On-trip help in 3 languages"
+              },
+              "items": [
+                {
+                  "id": "tailor-made",
+                  "icon": "PiPencilSimpleLine",
+                  "title": "Made to measure",
+                  "text": "No fixed packages: your dates, pace, budget and the things you love shape every plan."
+                },
+                {
+                  "id": "checked",
+                  "icon": "PiSealCheck",
+                  "title": "Personally checked",
+                  "text": "Our team visits the hotels, tests the transfers and meets the guides before you do."
+                },
+                {
+                  "id": "prices",
+                  "icon": "PiReceipt",
+                  "title": "Clear, fair prices",
+                  "text": "One price per person with taxes shown, no surprises at check-in and no hidden fees."
+                },
+                {
+                  "id": "support",
+                  "icon": "PiLifebuoy",
+                  "title": "Help when it matters",
+                  "text": "A late flight or a closed road? Call us at any hour and we sort it out on the spot."
+                }
+              ]
+            }
+          }
+        },
+        "Experiences": {
+          "variants": {
+            "TravelExperiences1": {
+              "label": "Travel your way",
+              "title": "Choose the kind of",
+              "titleHighlight": "journey you want",
+              "text": "Six ways to travel, each planned by a specialist who loves exactly that.",
+              "toursLabel": "{count} tours",
+              "linkText": "See tours",
+              "items": [
+                {
+                  "id": "spiritual",
+                  "icon": "PiFlowerLotus",
+                  "title": "Spiritual Journeys",
+                  "text": "Ganga aarti in Varanasi, the hills of Rishikesh and the Char Dham, with stays and darshan planned around you.",
+                  "image": "/images/experiences/spiritual.webp",
+                  "imageAlt": "Spiritual Journeys with Voyara",
+                  "tours": 22,
+                  "points": [
+                    "Darshan and puja arranged",
+                    "Stays close to the temples",
+                    "Gentle, unhurried pacing",
+                    "Local priests and guides"
+                  ],
+                  "url": "/tours"
+                },
+                {
+                  "id": "adventure",
+                  "icon": "PiMountains",
+                  "title": "Adventure",
+                  "text": "High passes, glacier hikes and rafting, with safety gear and expert guides on every route.",
+                  "image": "/images/experiences/adventure.webp",
+                  "imageAlt": "Adventure with Voyara",
+                  "tours": 32,
+                  "points": [
+                    "Certified guides",
+                    "Safety gear included",
+                    "Small groups only",
+                    "Rest days built in"
+                  ],
+                  "url": "/tours"
+                },
+                {
+                  "id": "family",
+                  "icon": "PiUsersThree",
+                  "title": "Family Holidays",
+                  "text": "Connected rooms, gentle pacing and days planned so every age has something to look forward to.",
+                  "image": "/images/experiences/family.webp",
+                  "imageAlt": "Family Holidays with Voyara",
+                  "tours": 28,
+                  "points": [
+                    "Kid-friendly hotels",
+                    "Shorter travel days",
+                    "Activities for all ages",
+                    "Doctor on call"
+                  ],
+                  "url": "/tours"
+                },
+                {
+                  "id": "wildlife",
+                  "icon": "PiBinoculars",
+                  "title": "Wildlife & Safari",
+                  "text": "Morning game drives, tented camps and naturalists who know where the big cats rest.",
+                  "image": "/images/experiences/wildlife.webp",
+                  "imageAlt": "Wildlife & Safari with Voyara",
+                  "tours": 14,
+                  "points": [
+                    "Expert naturalists",
+                    "Small safari vehicles",
+                    "Camps inside the parks",
+                    "Best seasons only"
+                  ],
+                  "url": "/tours"
+                },
+                {
+                  "id": "culture",
+                  "icon": "PiBank",
+                  "title": "Culture & Heritage",
+                  "text": "Palaces, temples and old quarters with historians and local hosts who bring them to life.",
+                  "image": "/images/experiences/culture.webp",
+                  "imageAlt": "Culture & Heritage with Voyara",
+                  "tours": 26,
+                  "points": [
+                    "Historian-led walks",
+                    "Heritage hotels",
+                    "Cooking with locals",
+                    "Craft village visits"
+                  ],
+                  "url": "/tours"
+                },
+                {
+                  "id": "luxury",
+                  "icon": "PiDiamond",
+                  "title": "Luxury Escapes",
+                  "text": "Suites with a view, private transfers and tables at places that are hard to book.",
+                  "image": "/images/experiences/luxury.webp",
+                  "imageAlt": "Luxury Escapes with Voyara",
+                  "tours": 19,
+                  "points": [
+                    "Five-star stays",
+                    "Private chauffeurs",
+                    "Butler and concierge",
+                    "Exclusive experiences"
+                  ],
+                  "url": "/tours"
+                }
+              ]
+            },
+            "TravelExperiences2": {
+              "label": "Travel experiences",
+              "title": "Every traveller is",
+              "titleHighlight": "a little different",
+              "text": "Tell us how you like to travel and we match you with the specialist and the trips that fit.",
+              "toursLabel": "{count} tours",
+              "linkText": "See tours"
+            }
+          }
+        },
+        "Testimonials": {
+          "variants": {
+            "TravelTestimonials1": {
+              "label": "Traveller stories",
+              "title": "Trips that people",
+              "titleHighlight": "still talk about",
+              "previousLabel": "Previous review",
+              "nextLabel": "Next review",
+              "rating": 4.9,
+              "ratingText": "Average from 3,200+ verified reviews",
+              "items": [
+                {
+                  "id": "review-1",
+                  "name": "Riya & Kabir Malhotra",
+                  "role": "Gurugram",
+                  "image": "/images/testimonials/client-1.webp",
+                  "imageAlt": "Portrait of Riya & Kabir Malhotra",
+                  "text": "Every detail felt considered, from our private pool villa to the driver who knew quiet Ubud. We simply turned up and enjoyed the finest honeymoon imaginable.",
+                  "stars": 5,
+                  "trip": "Honeymoon in Bali"
+                },
+                {
+                  "id": "review-2",
+                  "name": "Arjun Nair",
+                  "role": "Bengaluru",
+                  "image": "/images/testimonials/client-2.webp",
+                  "imageAlt": "Portrait of Arjun Nair",
+                  "text": "Nine days on the bike, two mechanics, oxygen in the support jeep and comfortable campsites. Voyara handled all permits so we only had to enjoy the ride.",
+                  "stars": 5,
+                  "trip": "Ladakh Road Trip"
+                },
+                {
+                  "id": "review-3",
+                  "name": "Meera Iyer",
+                  "role": "Chennai",
+                  "image": "/images/testimonials/client-3.webp",
+                  "imageAlt": "Portrait of Meera Iyer",
+                  "text": "Our Kyoto guide took us to temples before the crowds and to a hidden tea house. Every hotel pick was spot on, quiet and close to everything we wanted to see.",
+                  "stars": 5,
+                  "trip": "Kyoto in Spring"
+                },
+                {
+                  "id": "review-4",
+                  "name": "Vikram Sethi",
+                  "role": "Mumbai",
+                  "image": "/images/testimonials/client-4.webp",
+                  "imageAlt": "Portrait of Vikram Sethi",
+                  "text": "The train passes, hotels and transfers lined up perfectly across four cities. When one train ran late, the team rebooked our dinner before we even asked.",
+                  "stars": 4,
+                  "trip": "Swiss Alps & Lakes"
+                },
+                {
+                  "id": "review-5",
+                  "name": "Sneha Kapoor",
+                  "role": "New Delhi",
+                  "image": "/images/testimonials/client-5.webp",
+                  "imageAlt": "Portrait of Sneha Kapoor",
+                  "text": "Travelling with two children and my parents is never simple, but this was. Connected rooms, a slow pace and a desert evening the kids still talk about.",
+                  "stars": 5,
+                  "trip": "Family trip to Dubai"
+                },
+                {
+                  "id": "review-6",
+                  "name": "Farhan Qureshi",
+                  "role": "Hyderabad",
+                  "image": "/images/testimonials/client-6.webp",
+                  "imageAlt": "Portrait of Farhan Qureshi",
+                  "text": "Seeing the migration in the Mara was a dream, and our camp felt like home. A small group, brilliant guide, and Priya checked in on us every single day.",
+                  "stars": 5,
+                  "trip": "Kenya Safari"
+                }
+              ]
+            }
+          }
+        },
+        "Reviews": {
+          "variants": {
+            "TravelReviews1": {
+              "label": "Reviews",
+              "title": "Rated by people",
+              "titleHighlight": "who travelled",
+              "text": "Every review comes from a traveller after a trip we planned. We read them all, and we answer the ones that tell us to do better.",
+              "rating": 4.9,
+              "ratingText": "from 3,200+ verified reviews",
+              "breakdown": [
+                {
+                  "id": "five",
+                  "stars": 5,
+                  "percent": 86
+                },
+                {
+                  "id": "four",
+                  "stars": 4,
+                  "percent": 10
+                },
+                {
+                  "id": "three",
+                  "stars": 3,
+                  "percent": 3
+                },
+                {
+                  "id": "two",
+                  "stars": 2,
+                  "percent": 1
+                },
+                {
+                  "id": "one",
+                  "stars": 1,
+                  "percent": 0
+                }
+              ],
+              "buttonText": "Share Your Story",
+              "buttonUrl": "/contact-us"
+            }
+          }
+        },
+        "Blogs": {
+          "variants": {
+            "TravelBlogs1": {
+              "label": "Travel journal",
+              "title": "Stories and tips for",
+              "titleHighlight": "your next trip",
+              "readMoreText": "Read story",
+              "buttonText": "All Stories",
+              "buttonUrl": "/blog"
+            },
+            "TravelBlogs2": {
+              "label": "Keep reading",
+              "title": "More from",
+              "titleHighlight": "the journal",
+              "readMoreText": "Read story"
+            }
+          }
+        },
+        "BlogGrid": {
+          "variants": {
+            "TravelBlogGrid1": {
+              "readMoreText": "Read story",
+              "filterLabel": "Filter stories by topic",
+              "allLabel": "All Stories",
+              "filters": [
+                {
+                  "id": "tips",
+                  "label": "Travel Tips"
+                },
+                {
+                  "id": "food",
+                  "label": "Food & Culture"
+                },
+                {
+                  "id": "destinations",
+                  "label": "Destinations"
+                },
+                {
+                  "id": "adventure",
+                  "label": "Adventure"
+                }
+              ],
+              "items": [
+                {
+                  "id": "packing-light",
+                  "title": "How to Pack Light for Two Weeks Away",
+                  "excerpt": "One carry-on, fourteen days and no regrets: the list our travel experts swear by, and the things they always leave at home.",
+                  "image": "/images/blog/camera-and-sunglasses.webp",
+                  "imageAlt": "A camera, sunglasses and a map laid out for a trip",
+                  "category": "Travel Tips",
+                  "date": "02 Dec 2026",
+                  "readTime": "6 min read",
+                  "url": "/blog/blog-details"
+                },
+                {
+                  "id": "street-food",
+                  "title": "Eating Your Way Through Bangkok's Street Food",
+                  "excerpt": "From boat noodles to mango sticky rice: where to eat, what to order and how to tell a great stall from a tourist one.",
+                  "image": "/images/blog/street-food-stall.webp",
+                  "imageAlt": "A busy street food stall at night with steaming woks",
+                  "category": "Food & Culture",
+                  "date": "24 Nov 2026",
+                  "readTime": "8 min read",
+                  "url": "/blog/blog-details"
+                },
+                {
+                  "id": "northern-lights",
+                  "title": "Chasing the Northern Lights in Iceland",
+                  "excerpt": "When to go, where to stay and how to read the aurora forecast, so a cloudy night does not spoil the whole trip.",
+                  "image": "/images/blog/northern-lights.webp",
+                  "imageAlt": "Green northern lights over a snowy landscape",
+                  "category": "Destinations",
+                  "date": "15 Nov 2026",
+                  "readTime": "7 min read",
+                  "url": "/blog/blog-details"
+                },
+                {
+                  "id": "scenic-trains",
+                  "title": "Five Scenic Train Journeys Worth the Slow Way",
+                  "excerpt": "Glacier Express, Bernina and three more rail routes where the window seat is the best part of the holiday.",
+                  "image": "/images/blog/red-train-lake.webp",
+                  "imageAlt": "A red train crossing beside a mountain lake",
+                  "category": "Destinations",
+                  "date": "06 Nov 2026",
+                  "readTime": "5 min read",
+                  "url": "/blog/blog-details"
+                },
+                {
+                  "id": "road-trip",
+                  "title": "Planning Your First Self-Drive Road Trip",
+                  "excerpt": "Routes, rentals, rest stops and insurance: how to plan a road trip abroad that feels free but never goes wrong.",
+                  "image": "/images/blog/open-road.webp",
+                  "imageAlt": "An empty road stretching towards hills under a big sky",
+                  "category": "Adventure",
+                  "date": "28 Oct 2026",
+                  "readTime": "9 min read",
+                  "url": "/blog/blog-details"
+                },
+                {
+                  "id": "island-hopping",
+                  "title": "Island Hopping Without the Stress",
+                  "excerpt": "How to link three islands by ferry and seaplane, how long to stay on each, and when to book the boats.",
+                  "image": "/images/blog/tropical-coast.webp",
+                  "imageAlt": "A green tropical coastline above clear turquoise water",
+                  "category": "Travel Tips",
+                  "date": "19 Oct 2026",
+                  "readTime": "6 min read",
+                  "url": "/blog/blog-details"
+                }
+              ]
+            }
+          }
+        },
+        "BlogDetail": {
+          "variants": {
+            "TravelBlogDetail1": {
+              "category": "Travel Tips",
+              "date": "02 Dec 2026",
+              "readTime": "6 min read",
+              "author": "Isha Verma",
+              "authorRole": "Senior Travel Designer",
+              "authorImage": "/images/team/member-2.webp",
+              "authorImageAlt": "Portrait of Isha Verma",
+              "title": "How to Pack Light for Two Weeks Away",
+              "image": "/images/blog/camera-and-sunglasses.webp",
+              "imageAlt": "A camera, sunglasses and a map laid out for a trip",
+              "blocks": [
+                {
+                  "id": "intro",
+                  "type": "paragraph",
+                  "text": "After planning trips for twelve years I have one rule I give every traveller: if you can carry it up three flights of stairs without stopping, you have packed well. Two weeks fits in one carry-on and a small day bag, in any season, once you think in outfits rather than items."
+                },
+                {
+                  "id": "h-capsule",
+                  "type": "heading",
+                  "text": "Build a small capsule, not a pile"
+                },
+                {
+                  "id": "capsule",
+                  "type": "paragraph",
+                  "text": "Pick two colours that go with everything and one accent. Every top should work with every bottom, which turns eight pieces into more than a dozen outfits. Merino and linen dry overnight, so three of each is plenty when you can rinse them in the sink."
+                },
+                {
+                  "id": "list",
+                  "type": "list",
+                  "items": [
+                    "Three tops and two bottoms in the same palette",
+                    "One warm layer and one light rain jacket",
+                    "Comfortable walking shoes plus sandals",
+                    "A scarf that works as a wrap, a cover-up and a blanket",
+                    "Travel-size toiletries in one clear pouch"
+                  ]
+                },
+                {
+                  "id": "quote",
+                  "type": "quote",
+                  "text": "Pack for the trip you are taking, not for every trip you might take. The shops abroad sell socks too."
+                },
+                {
+                  "id": "h-documents",
+                  "type": "heading",
+                  "text": "Keep documents and gadgets in one place"
+                },
+                {
+                  "id": "documents",
+                  "type": "paragraph",
+                  "text": "Put the passport, printed bookings, cards and a little local cash in one zipped pouch that never leaves your day bag. One universal adapter and one power bank cover most phones and cameras, and a short cable takes less space than three long ones."
+                },
+                {
+                  "id": "end",
+                  "type": "paragraph",
+                  "text": "The real reward of packing light is freedom: you take the train instead of a taxi, change plans without worry, and never stand at a carousel. Try it once and you will not go back."
+                }
+              ],
+              "tags": [
+                "Packing",
+                "Carry-on",
+                "Travel tips"
+              ],
+              "shareLabel": "Share",
+              "shareLinks": [
+                {
+                  "id": "facebook",
+                  "icon": "PiFacebookLogo",
+                  "label": "Share on Facebook",
+                  "url": "https://www.facebook.com/"
+                },
+                {
+                  "id": "x",
+                  "icon": "PiXLogo",
+                  "label": "Share on X",
+                  "url": "https://x.com/"
+                },
+                {
+                  "id": "whatsapp",
+                  "icon": "PiWhatsappLogo",
+                  "label": "Share on WhatsApp",
+                  "url": "https://wa.me/"
+                }
+              ],
+              "sidebar": {
+                "categoriesTitle": "Topics",
+                "categories": [
+                  {
+                    "id": "tips",
+                    "label": "Travel Tips",
+                    "count": 14,
+                    "url": "/blog"
+                  },
+                  {
+                    "id": "food",
+                    "label": "Food & Culture",
+                    "count": 9,
+                    "url": "/blog"
+                  },
+                  {
+                    "id": "destinations",
+                    "label": "Destinations",
+                    "count": 21,
+                    "url": "/blog"
+                  },
+                  {
+                    "id": "adventure",
+                    "label": "Adventure",
+                    "count": 7,
+                    "url": "/blog"
+                  }
+                ],
+                "recentTitle": "Recent stories",
+                "cta": {
+                  "icon": "PiAirplaneTilt",
+                  "title": "Ready to book your next trip?",
+                  "text": "Choose a tour, a date and your group, and a travel expert confirms the details within a day.",
+                  "buttonText": "Book Your Tour",
+                  "buttonUrl": "/book-now"
+                }
+              }
+            }
+          }
+        },
+        "Cta": {
+          "variants": {
+            "TravelCta1": {
+              "label": "Start planning",
+              "title": "Your next great trip",
+              "titleHighlight": "starts with a chat",
+              "text": "Tell us a little about the holiday you have in mind. A travel expert will call you back with ideas, dates and an honest price.",
+              "image": "/images/common/cta-golden-sky.webp",
+              "imageAlt": "Clouds glowing gold over the sea at sunset",
+              "primaryButton": {
+                "text": "Book Your Tour",
+                "url": "/book-now"
+              },
+              "secondaryButton": {
+                "text": "Talk to an Expert",
+                "url": "/contact-us"
+              }
+            }
+          }
+        },
+        "Values": {
+          "variants": {
+            "TravelValues1": {
+              "label": "What we stand for",
+              "title": "Four promises behind",
+              "titleHighlight": "every journey",
+              "items": [
+                {
+                  "id": "care",
+                  "icon": "PiHandHeart",
+                  "title": "Care in the details",
+                  "text": "We plan every transfer, room and table as if our own family were travelling."
+                },
+                {
+                  "id": "honesty",
+                  "icon": "PiScales",
+                  "title": "Honest advice",
+                  "text": "If a hotel or a season is not right for you, we say so, even when it costs us a booking."
+                },
+                {
+                  "id": "local",
+                  "icon": "PiPlant",
+                  "title": "Travel that gives back",
+                  "text": "Local guides, family-run stays and fair pay for the people who host our travellers."
+                },
+                {
+                  "id": "always-on",
+                  "icon": "PiClockCountdown",
+                  "title": "Always reachable",
+                  "text": "From the first idea to the flight home, a real person answers when you call."
+                }
+              ]
+            },
+            "TravelValues2": {
+              "label": "Life at Voyara",
+              "title": "Why people love",
+              "titleHighlight": "working here",
+              "text": "We are a team of 60 who plan journeys for a living, and we look after each other the way we look after our travellers.",
+              "items": [
+                {
+                  "id": "fam-trips",
+                  "icon": "PiAirplaneTakeoff",
+                  "title": "Two study trips a year",
+                  "text": "See the places you sell: every team member travels on us twice a year."
+                },
+                {
+                  "id": "growth",
+                  "icon": "PiTrendUp",
+                  "title": "Room to grow",
+                  "text": "Mentors, training budgets and a clear path from trainee to senior designer."
+                },
+                {
+                  "id": "flexible",
+                  "icon": "PiHouseLine",
+                  "title": "Flexible weeks",
+                  "text": "Two days from home each week and core hours that respect your life."
+                },
+                {
+                  "id": "health",
+                  "icon": "PiFirstAidKit",
+                  "title": "Health for the family",
+                  "text": "Medical cover for you, your partner, your children and your parents."
+                }
+              ]
+            }
+          }
+        },
+        "Timeline": {
+          "variants": {
+            "TravelTimeline1": {
+              "label": "Our story",
+              "title": "Fifteen years of",
+              "titleHighlight": "planning journeys",
+              "items": [
+                {
+                  "id": "2011",
+                  "year": "2011",
+                  "title": "One desk in Delhi",
+                  "text": "Ananya Mehra starts Voyara with two colleagues and a wall map."
+                },
+                {
+                  "id": "2014",
+                  "year": "2014",
+                  "title": "Beyond India",
+                  "text": "Our first trips to Bali, Dubai and Switzerland, all checked in person."
+                },
+                {
+                  "id": "2018",
+                  "year": "2018",
+                  "title": "10,000 travellers",
+                  "text": "A new studio in Connaught Place and specialists for each region."
+                },
+                {
+                  "id": "2022",
+                  "year": "2022",
+                  "title": "24/7 on-trip help",
+                  "text": "A support desk that answers at any hour, in three languages."
+                },
+                {
+                  "id": "2026",
+                  "year": "2026",
+                  "title": "48,000 and counting",
+                  "text": "120 destinations, 350 trusted partners and the same care as day one."
+                }
+              ]
+            }
+          }
+        },
+        "Team": {
+          "variants": {
+            "TravelTeam1": {
+              "label": "Our travel experts",
+              "title": "The people who",
+              "titleHighlight": "plan your trips",
+              "text": "Each of our designers specialises in the regions they know best, and has travelled there many times.",
+              "buttonText": "Meet the Whole Team",
+              "buttonUrl": "/team",
+              "items": [
+                {
+                  "id": "member-1",
+                  "name": "Ananya Mehra",
+                  "role": "Founder & Head of Journeys",
+                  "speciality": "Europe & Japan",
+                  "image": "/images/team/member-1.webp",
+                  "imageAlt": "Portrait of Ananya Mehra",
+                  "socials": [
+                    {
+                      "id": "linkedin",
+                      "icon": "PiLinkedinLogo",
+                      "label": "Ananya Mehra on LinkedIn",
+                      "url": "https://www.linkedin.com/"
+                    },
+                    {
+                      "id": "instagram",
+                      "icon": "PiInstagramLogo",
+                      "label": "Ananya Mehra on Instagram",
+                      "url": "https://www.instagram.com/"
+                    }
+                  ]
+                },
+                {
+                  "id": "member-2",
+                  "name": "Isha Verma",
+                  "role": "Senior Travel Designer",
+                  "speciality": "Indonesia & Thailand",
+                  "image": "/images/team/member-2.webp",
+                  "imageAlt": "Portrait of Isha Verma",
+                  "socials": [
+                    {
+                      "id": "linkedin",
+                      "icon": "PiLinkedinLogo",
+                      "label": "Isha Verma on LinkedIn",
+                      "url": "https://www.linkedin.com/"
+                    },
+                    {
+                      "id": "instagram",
+                      "icon": "PiInstagramLogo",
+                      "label": "Isha Verma on Instagram",
+                      "url": "https://www.instagram.com/"
+                    }
+                  ]
+                },
+                {
+                  "id": "member-3",
+                  "name": "Rohan Bhatia",
+                  "role": "Adventure Specialist",
+                  "speciality": "Ladakh & Himalayas",
+                  "image": "/images/team/member-3.webp",
+                  "imageAlt": "Portrait of Rohan Bhatia",
+                  "socials": [
+                    {
+                      "id": "linkedin",
+                      "icon": "PiLinkedinLogo",
+                      "label": "Rohan Bhatia on LinkedIn",
+                      "url": "https://www.linkedin.com/"
+                    },
+                    {
+                      "id": "instagram",
+                      "icon": "PiInstagramLogo",
+                      "label": "Rohan Bhatia on Instagram",
+                      "url": "https://www.instagram.com/"
+                    }
+                  ]
+                },
+                {
+                  "id": "member-4",
+                  "name": "Priya Menon",
+                  "role": "Safari & Wildlife Expert",
+                  "speciality": "East Africa",
+                  "image": "/images/team/member-4.webp",
+                  "imageAlt": "Portrait of Priya Menon",
+                  "socials": [
+                    {
+                      "id": "linkedin",
+                      "icon": "PiLinkedinLogo",
+                      "label": "Priya Menon on LinkedIn",
+                      "url": "https://www.linkedin.com/"
+                    },
+                    {
+                      "id": "instagram",
+                      "icon": "PiInstagramLogo",
+                      "label": "Priya Menon on Instagram",
+                      "url": "https://www.instagram.com/"
+                    }
+                  ]
+                },
+                {
+                  "id": "member-5",
+                  "name": "Karan Malhotra",
+                  "role": "Luxury Travel Designer",
+                  "speciality": "Maldives & Dubai",
+                  "image": "/images/team/member-5.webp",
+                  "imageAlt": "Portrait of Karan Malhotra",
+                  "socials": [
+                    {
+                      "id": "linkedin",
+                      "icon": "PiLinkedinLogo",
+                      "label": "Karan Malhotra on LinkedIn",
+                      "url": "https://www.linkedin.com/"
+                    },
+                    {
+                      "id": "instagram",
+                      "icon": "PiInstagramLogo",
+                      "label": "Karan Malhotra on Instagram",
+                      "url": "https://www.instagram.com/"
+                    }
+                  ]
+                },
+                {
+                  "id": "member-6",
+                  "name": "Neha Joshi",
+                  "role": "Honeymoon Specialist",
+                  "speciality": "Islands & Greece",
+                  "image": "/images/team/member-6.webp",
+                  "imageAlt": "Portrait of Neha Joshi",
+                  "socials": [
+                    {
+                      "id": "linkedin",
+                      "icon": "PiLinkedinLogo",
+                      "label": "Neha Joshi on LinkedIn",
+                      "url": "https://www.linkedin.com/"
+                    },
+                    {
+                      "id": "instagram",
+                      "icon": "PiInstagramLogo",
+                      "label": "Neha Joshi on Instagram",
+                      "url": "https://www.instagram.com/"
+                    }
+                  ]
+                },
+                {
+                  "id": "member-7",
+                  "name": "Aditya Rao",
+                  "role": "Operations Lead",
+                  "speciality": "24/7 support desk",
+                  "image": "/images/team/member-7.webp",
+                  "imageAlt": "Portrait of Aditya Rao",
+                  "socials": [
+                    {
+                      "id": "linkedin",
+                      "icon": "PiLinkedinLogo",
+                      "label": "Aditya Rao on LinkedIn",
+                      "url": "https://www.linkedin.com/"
+                    },
+                    {
+                      "id": "instagram",
+                      "icon": "PiInstagramLogo",
+                      "label": "Aditya Rao on Instagram",
+                      "url": "https://www.instagram.com/"
+                    }
+                  ]
+                },
+                {
+                  "id": "member-8",
+                  "name": "Tanvi Shah",
+                  "role": "Family Travel Designer",
+                  "speciality": "India & Singapore",
+                  "image": "/images/team/member-8.webp",
+                  "imageAlt": "Portrait of Tanvi Shah",
+                  "socials": [
+                    {
+                      "id": "linkedin",
+                      "icon": "PiLinkedinLogo",
+                      "label": "Tanvi Shah on LinkedIn",
+                      "url": "https://www.linkedin.com/"
+                    },
+                    {
+                      "id": "instagram",
+                      "icon": "PiInstagramLogo",
+                      "label": "Tanvi Shah on Instagram",
+                      "url": "https://www.instagram.com/"
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        "TourDetail": {
+          "variants": {
+            "TravelTourDetail1": {
+              "category": "Luxury Escapes",
+              "title": "Swiss Alps & Lakes Escape",
+              "location": "Lucerne, Interlaken & Zermatt, Switzerland",
+              "rating": 4.9,
+              "reviewsText": "214 traveller reviews",
+              "gallery": [
+                {
+                  "id": "castle",
+                  "image": "/images/tours/swiss-lake-castle.webp",
+                  "imageAlt": "A castle on the shore of a Swiss lake below the Alps"
+                },
+                {
+                  "id": "lucerne",
+                  "image": "/images/tour/lucerne-chapel-bridge.webp",
+                  "imageAlt": "The wooden Chapel Bridge in Lucerne"
+                },
+                {
+                  "id": "zermatt",
+                  "image": "/images/tour/zermatt-matterhorn.webp",
+                  "imageAlt": "The Matterhorn above the village of Zermatt"
+                },
+                {
+                  "id": "railway",
+                  "image": "/images/tour/matterhorn-railway.webp",
+                  "imageAlt": "A red mountain train with the Matterhorn behind"
+                },
+                {
+                  "id": "village",
+                  "image": "/images/tour/alpine-lake-village.webp",
+                  "imageAlt": "An alpine village on a clear lake"
+                }
+              ],
+              "facts": [
+                {
+                  "id": "duration",
+                  "icon": "PiClock",
+                  "label": "Duration",
+                  "value": "8 Days"
+                },
+                {
+                  "id": "group",
+                  "icon": "PiUsersThree",
+                  "label": "Group size",
+                  "value": "Max 12"
+                },
+                {
+                  "id": "level",
+                  "icon": "PiMountains",
+                  "label": "Activity",
+                  "value": "Easy walks"
+                },
+                {
+                  "id": "language",
+                  "icon": "PiTranslate",
+                  "label": "Guide",
+                  "value": "English, Hindi"
+                }
+              ],
+              "overview": {
+                "title": "Tour overview",
+                "text": "Eight unhurried days across the heart of Switzerland: the old town and lake of Lucerne, the peaks above Interlaken and the car-free village of Zermatt under the Matterhorn. You travel first class on the panoramic trains, stay in lakeside and mountain hotels we know well, and keep afternoons free to wander.",
+                "highlights": [
+                  "Glacier Express in panoramic first class",
+                  "Jungfraujoch, the Top of Europe",
+                  "Boat cruise on Lake Lucerne",
+                  "Sunrise over the Matterhorn",
+                  "Cheese and chocolate tasting",
+                  "Swiss Travel Pass for 8 days"
+                ]
+              },
+              "itinerary": {
+                "title": "Day by day",
+                "mealsLabel": "Meals",
+                "stayLabel": "Stay",
+                "items": [
+                  {
+                    "id": "d1",
+                    "day": "Day 1",
+                    "title": "Arrive in Zurich, on to Lucerne",
+                    "text": "A private transfer from Zurich airport to your lakeside hotel in Lucerne. Evening walk over the Chapel Bridge and dinner in the old town.",
+                    "meals": "Dinner",
+                    "stay": "Hotel Schweizerhof, Lucerne"
+                  },
+                  {
+                    "id": "d2",
+                    "day": "Day 2",
+                    "title": "Lake cruise and Mount Pilatus",
+                    "text": "Cruise across Lake Lucerne, ride the steepest cogwheel railway in the world to Pilatus and come down by cable car.",
+                    "meals": "Breakfast",
+                    "stay": "Hotel Schweizerhof, Lucerne"
+                  },
+                  {
+                    "id": "d3",
+                    "day": "Day 3",
+                    "title": "Golden Pass to Interlaken",
+                    "text": "The panoramic Golden Pass train between two lakes, then a free afternoon in Interlaken or a paragliding flight.",
+                    "meals": "Breakfast",
+                    "stay": "Victoria-Jungfrau, Interlaken"
+                  },
+                  {
+                    "id": "d4",
+                    "day": "Day 4",
+                    "title": "Jungfraujoch, Top of Europe",
+                    "text": "The railway up through the Eiger to 3,454 metres, the Ice Palace and the Aletsch glacier at your feet.",
+                    "meals": "Breakfast, Lunch",
+                    "stay": "Victoria-Jungfrau, Interlaken"
+                  },
+                  {
+                    "id": "d5",
+                    "day": "Day 5",
+                    "title": "Glacier Express to Zermatt",
+                    "text": "Eight hours of glaciers, gorges and viaducts in panoramic first class, with lunch served at your seat.",
+                    "meals": "Breakfast, Lunch",
+                    "stay": "Mont Cervin Palace, Zermatt"
+                  },
+                  {
+                    "id": "d6",
+                    "day": "Day 6",
+                    "title": "Gornergrat and the Matterhorn",
+                    "text": "Early train to Gornergrat for sunrise on the Matterhorn, then an easy walk past the Riffelsee lake.",
+                    "meals": "Breakfast, Dinner",
+                    "stay": "Mont Cervin Palace, Zermatt"
+                  },
+                  {
+                    "id": "d7",
+                    "day": "Day 7",
+                    "title": "Back to Zurich",
+                    "text": "Train to Zurich, a cheese and chocolate tasting, and a farewell dinner in the old town.",
+                    "meals": "Breakfast, Dinner",
+                    "stay": "Storchen Hotel, Zurich"
+                  },
+                  {
+                    "id": "d8",
+                    "day": "Day 8",
+                    "title": "Fly home",
+                    "text": "A relaxed morning and a private transfer to Zurich airport for your flight home.",
+                    "meals": "Breakfast",
+                    "stay": "Flight home"
+                  }
+                ]
+              },
+              "included": {
+                "title": "What is included",
+                "items": [
+                  "7 nights in 4 and 5-star hotels",
+                  "Daily breakfast, 2 lunches, 3 dinners",
+                  "Swiss Travel Pass, first class",
+                  "Glacier Express and Jungfraujoch tickets",
+                  "Private airport transfers",
+                  "24/7 Voyara support"
+                ]
+              },
+              "excluded": {
+                "title": "Not included",
+                "items": [
+                  "International flights",
+                  "Swiss visa fees",
+                  "Travel insurance",
+                  "Lunches and dinners not listed",
+                  "Tips and personal expenses"
+                ]
+              },
+              "booking": {
+                "fromLabel": "From",
+                "currency": "₹",
+                "price": 189999,
+                "oldPrice": 209999,
+                "perPersonLabel": "per person, twin sharing",
+                "saveLabel": "Save {amount}",
+                "points": [
+                  {
+                    "id": "duration",
+                    "icon": "PiClock",
+                    "text": "8 Days / 7 Nights"
+                  },
+                  {
+                    "id": "group",
+                    "icon": "PiUsersThree",
+                    "text": "Max 12 travellers"
+                  },
+                  {
+                    "id": "change",
+                    "icon": "PiArrowsClockwise",
+                    "text": "Free date change, up to 30 days before"
+                  }
+                ],
+                "button": {
+                  "text": "Book This Tour",
+                  "url": "/book-now"
+                },
+                "note": "No payment now. We hold your place for 48 hours while you decide.",
+                "help": {
+                  "icon": "PiPhoneCall",
+                  "title": "Questions about this tour?",
+                  "text": "+91 98110 24680",
+                  "url": "tel:+919811024680"
+                }
+              }
+            }
+          }
+        },
+        "Services": {
+          "variants": {
+            "TravelServices1": {
+              "label": "What we do",
+              "title": "Everything your trip needs,",
+              "titleHighlight": "in one place",
+              "text": "Book one part or let us arrange the whole journey. Either way, one expert looks after every detail.",
+              "detailsText": "Learn more",
+              "items": [
+                {
+                  "id": "flight-booking",
+                  "icon": "PiAirplaneTilt",
+                  "title": "Flight Booking",
+                  "text": "Smart routes, fair fares and good seats, with quick changes when your plans move.",
+                  "image": "/images/services/flight-booking.webp",
+                  "imageAlt": "A plane wing above the clouds at sunrise",
+                  "url": "/services/service-details"
+                },
+                {
+                  "id": "hotel-booking",
+                  "icon": "PiBed",
+                  "title": "Hotel Booking",
+                  "text": "Rooms we have checked ourselves, from boutique stays to resorts with a view.",
+                  "image": "/images/services/hotel-booking.webp",
+                  "imageAlt": "A bright hotel room with a large bed and a view",
+                  "url": "/services/service-details"
+                },
+                {
+                  "id": "visa-assistance",
+                  "icon": "PiIdentificationCard",
+                  "title": "Visa Assistance",
+                  "text": "Forms, documents and appointments handled, with a checklist for every country.",
+                  "image": "/images/services/visa-assistance.webp",
+                  "imageAlt": "A passport with visa stamps on a desk",
+                  "url": "/services/service-details"
+                },
+                {
+                  "id": "cruise-holidays",
+                  "icon": "PiBoat",
+                  "title": "Cruise Holidays",
+                  "text": "River and ocean cruises with the right cabin, shore trips and flights that fit.",
+                  "image": "/images/services/cruise-holidays.webp",
+                  "imageAlt": "A cruise ship sailing on calm blue water",
+                  "url": "/services/service-details"
+                },
+                {
+                  "id": "road-trips",
+                  "icon": "PiSteeringWheel",
+                  "title": "Self-Drive Road Trips",
+                  "text": "Routes, rental cars and stays along the way, planned for easy driving days.",
+                  "image": "/images/services/road-trips.webp",
+                  "imageAlt": "A car on an open road through wide landscapes",
+                  "url": "/services/service-details"
+                },
+                {
+                  "id": "guided-tours",
+                  "icon": "PiFlag",
+                  "title": "Guided Tours",
+                  "text": "Local guides and historians who bring cities, temples and parks to life.",
+                  "image": "/images/services/guided-tours.webp",
+                  "imageAlt": "A guide leading a small group through an old town",
+                  "url": "/services/service-details"
+                },
+                {
+                  "id": "travel-insurance",
+                  "icon": "PiShieldCheck",
+                  "title": "Travel Insurance",
+                  "text": "Cover for health, delays, lost bags and cancellations, explained in plain words.",
+                  "image": "/images/services/travel-insurance.webp",
+                  "imageAlt": "A traveller with a backpack looking over mountains",
+                  "url": "/services/service-details"
+                },
+                {
+                  "id": "honeymoon-planning",
+                  "icon": "PiHeart",
+                  "title": "Honeymoon Planning",
+                  "text": "Private villas, surprises and slow days for two, planned around your wedding dates.",
+                  "image": "/images/services/honeymoon-planning.webp",
+                  "imageAlt": "A couple on a beach at sunset",
+                  "url": "/services/service-details"
+                }
+              ]
+            }
+          }
+        },
+        "Process": {
+          "variants": {
+            "TravelProcess1": {
+              "label": "How it works",
+              "title": "From first idea to",
+              "titleHighlight": "the flight home",
+              "text": "Four simple steps, and a real person beside you at each one.",
+              "stepLabel": "Step {number}",
+              "steps": [
+                {
+                  "id": "share",
+                  "icon": "PiChatCircleText",
+                  "title": "Share your idea",
+                  "text": "Tell us where, when, who is coming and how you like to travel."
+                },
+                {
+                  "id": "plan",
+                  "icon": "PiMapTrifold",
+                  "title": "Get your plan",
+                  "text": "Within 48 hours you receive a day-by-day plan with an honest price."
+                },
+                {
+                  "id": "book",
+                  "icon": "PiCreditCard",
+                  "title": "Book in one go",
+                  "text": "Pay 20% to confirm. We book hotels, flights, guides and transfers."
+                },
+                {
+                  "id": "travel",
+                  "icon": "PiSuitcaseRolling",
+                  "title": "Travel with support",
+                  "text": "Documents in your app and a 24/7 number for anything on the way."
+                }
+              ]
+            }
+          }
+        },
+        "ServiceOverview": {
+          "variants": {
+            "TravelServiceOverview1": {
+              "label": "Flight booking",
+              "title": "Good fares, good seats,",
+              "titleHighlight": "fewer worries",
+              "text": "We compare routes across airlines and booking classes to find the best mix of price, timing and comfort for your trip. Then we keep watching: if a flight changes, we rebook you before you need to ask.",
+              "points": [
+                "Fare checks across 400+ airlines",
+                "Seats and meals chosen for you",
+                "Group and family bookings",
+                "Free changes while we plan",
+                "Web check-in done for you",
+                "24/7 help if a flight is delayed"
+              ],
+              "highlights": [
+                {
+                  "id": "airlines",
+                  "value": "400+",
+                  "label": "Airlines compared"
+                },
+                {
+                  "id": "saved",
+                  "value": "18%",
+                  "label": "Average saving"
+                },
+                {
+                  "id": "support",
+                  "value": "24/7",
+                  "label": "Rebooking help"
+                }
+              ],
+              "buttonText": "Ask for a Fare",
+              "buttonUrl": "/contact-us",
+              "services": {
+                "title": "All services"
+              },
+              "help": {
+                "icon": "PiHeadset",
+                "title": "Need help choosing?",
+                "text": "Talk to a travel expert, Monday to Saturday from 9:30 am to 7:00 pm.",
+                "linkText": "+91 98110 24680",
+                "url": "tel:+919811024680"
+              }
+            }
+          }
+        },
+        "ServiceIncludes": {
+          "variants": {
+            "TravelServiceIncludes1": {
+              "label": "What you get",
+              "title": "Included with",
+              "titleHighlight": "every booking",
+              "items": [
+                {
+                  "id": "compare",
+                  "icon": "PiMagnifyingGlass",
+                  "title": "Honest comparison",
+                  "text": "Direct and connecting options side by side, with the real total price."
+                },
+                {
+                  "id": "seats",
+                  "icon": "PiArmchair",
+                  "title": "Seats and meals",
+                  "text": "Window or aisle, extra legroom and special meals booked in advance."
+                },
+                {
+                  "id": "baggage",
+                  "icon": "PiSuitcaseRolling",
+                  "title": "Baggage sorted",
+                  "text": "Clear allowances and extra bags added before you reach the airport."
+                },
+                {
+                  "id": "checkin",
+                  "icon": "PiTicket",
+                  "title": "Check-in done",
+                  "text": "Boarding passes sent to your phone the moment check-in opens."
+                },
+                {
+                  "id": "changes",
+                  "icon": "PiArrowsClockwise",
+                  "title": "Changes handled",
+                  "text": "Date changes and cancellations managed with the airline for you."
+                },
+                {
+                  "id": "alerts",
+                  "icon": "PiBellRinging",
+                  "title": "Flight alerts",
+                  "text": "Delays and gate changes sent to you and your family on WhatsApp."
+                }
+              ]
+            }
+          }
+        },
+        "RelatedServices": {
+          "variants": {
+            "TravelRelatedServices1": {
+              "label": "Other services",
+              "title": "Make the whole trip",
+              "titleHighlight": "easier",
+              "detailsText": "Learn more",
+              "serviceIds": [
+                "hotel-booking",
+                "visa-assistance",
+                "travel-insurance"
+              ]
+            }
+          }
+        },
+        "Newsletter": {
+          "variants": {
+            "TravelNewsletter1": {
+              "label": "The Voyara letter",
+              "title": "Trip ideas and deals,",
+              "titleHighlight": "once a month",
+              "text": "One short letter with a new destination, a seasonal deal and a tip from our experts. No spam, ever.",
+              "emailLabel": "Your e-mail address",
+              "placeholder": "Your e-mail address",
+              "buttonText": "Subscribe",
+              "note": "We never share your e-mail. Unsubscribe in one click.",
+              "sending": "Subscribing…",
+              "successTitle": "Welcome aboard!",
+              "success": "Your first letter arrives at the start of next month.",
+              "closeLabel": "Close message"
+            }
+          }
+        },
+        "Hotels": {
+          "variants": {
+            "TravelHotels1": {
+              "label": "Hand-picked stays",
+              "title": "Places to stay that",
+              "titleHighlight": "we have slept in",
+              "text": "Every hotel here was visited by our team. Pick the kind of stay you like and ask us about dates.",
+              "filterLabel": "Filter stays by kind",
+              "allLabel": "All Stays",
+              "filters": [
+                {
+                  "id": "villa",
+                  "label": "Villas"
+                },
+                {
+                  "id": "resort",
+                  "label": "Resorts"
+                },
+                {
+                  "id": "heritage",
+                  "label": "Heritage"
+                },
+                {
+                  "id": "lodge",
+                  "label": "Lodges"
+                },
+                {
+                  "id": "camp",
+                  "label": "Camps"
+                }
+              ],
+              "nightLabel": "/ night",
+              "fromLabel": "From",
+              "reviewsLabel": "({count})",
+              "currency": "₹",
+              "buttonText": "Contact Us",
+              "items": [
+                {
+                  "id": "overwater-villa",
+                  "name": "Azure Lagoon Overwater Villas",
+                  "location": "South Malé Atoll, Maldives",
+                  "type": "villa",
+                  "typeLabel": "Villa",
+                  "stars": 5,
+                  "rating": 4.9,
+                  "reviews": 612,
+                  "image": "/images/hotels/overwater-villa.webp",
+                  "imageAlt": "Overwater villas with steps into a lagoon",
+                  "amenities": [
+                    {
+                      "id": "pool",
+                      "icon": "PiSwimmingPool",
+                      "label": "Private pool"
+                    },
+                    {
+                      "id": "spa",
+                      "icon": "PiFlower",
+                      "label": "Spa"
+                    },
+                    {
+                      "id": "dining",
+                      "icon": "PiForkKnife",
+                      "label": "All inclusive"
+                    }
+                  ],
+                  "price": 48500,
+                  "url": "/book-now"
+                },
+                {
+                  "id": "forest-chalet",
+                  "name": "Pine Ridge Alpine Lodge",
+                  "location": "Grindelwald, Switzerland",
+                  "type": "lodge",
+                  "typeLabel": "Lodge",
+                  "stars": 4,
+                  "rating": 4.8,
+                  "reviews": 288,
+                  "image": "/images/hotels/forest-chalet.webp",
+                  "imageAlt": "A wooden chalet among pine trees in the Alps",
+                  "amenities": [
+                    {
+                      "id": "view",
+                      "icon": "PiMountains",
+                      "label": "Eiger view"
+                    },
+                    {
+                      "id": "fire",
+                      "icon": "PiFire",
+                      "label": "Fireplace"
+                    },
+                    {
+                      "id": "breakfast",
+                      "icon": "PiCoffee",
+                      "label": "Breakfast"
+                    }
+                  ],
+                  "price": 32900,
+                  "url": "/book-now"
+                },
+                {
+                  "id": "desert-camp",
+                  "name": "Thar Dunes Luxury Camp",
+                  "location": "Jaisalmer, Rajasthan",
+                  "type": "camp",
+                  "typeLabel": "Camp",
+                  "stars": 4,
+                  "rating": 4.7,
+                  "reviews": 341,
+                  "image": "/images/hotels/desert-camp.webp",
+                  "imageAlt": "Luxury tents among sand dunes at dusk",
+                  "amenities": [
+                    {
+                      "id": "stars",
+                      "icon": "PiMoonStars",
+                      "label": "Stargazing"
+                    },
+                    {
+                      "id": "dining",
+                      "icon": "PiForkKnife",
+                      "label": "Dinner & music"
+                    },
+                    {
+                      "id": "safari",
+                      "icon": "PiSun",
+                      "label": "Camel safari"
+                    }
+                  ],
+                  "price": 14500,
+                  "url": "/book-now"
+                },
+                {
+                  "id": "heritage-palace",
+                  "name": "Lake Palace Heritage Hotel",
+                  "location": "Udaipur, Rajasthan",
+                  "type": "heritage",
+                  "typeLabel": "Heritage",
+                  "stars": 5,
+                  "rating": 4.9,
+                  "reviews": 527,
+                  "image": "/images/hotels/heritage-palace.webp",
+                  "imageAlt": "A white palace hotel on a lake in Udaipur",
+                  "amenities": [
+                    {
+                      "id": "view",
+                      "icon": "PiWaves",
+                      "label": "Lake view"
+                    },
+                    {
+                      "id": "spa",
+                      "icon": "PiFlower",
+                      "label": "Spa"
+                    },
+                    {
+                      "id": "wifi",
+                      "icon": "PiWifiHigh",
+                      "label": "Free Wi-Fi"
+                    }
+                  ],
+                  "price": 38900,
+                  "url": "/book-now"
+                },
+                {
+                  "id": "palm-pool-resort",
+                  "name": "Ubud Palms Jungle Resort",
+                  "location": "Ubud, Bali",
+                  "type": "resort",
+                  "typeLabel": "Resort",
+                  "stars": 5,
+                  "rating": 4.8,
+                  "reviews": 704,
+                  "image": "/images/hotels/palm-pool-resort.webp",
+                  "imageAlt": "An infinity pool among palm trees in Bali",
+                  "amenities": [
+                    {
+                      "id": "pool",
+                      "icon": "PiSwimmingPool",
+                      "label": "Infinity pool"
+                    },
+                    {
+                      "id": "yoga",
+                      "icon": "PiPersonSimpleTaiChi",
+                      "label": "Daily yoga"
+                    },
+                    {
+                      "id": "breakfast",
+                      "icon": "PiCoffee",
+                      "label": "Breakfast"
+                    }
+                  ],
+                  "price": 21900,
+                  "url": "/book-now"
+                },
+                {
+                  "id": "beach-villa",
+                  "name": "Andaman Sands Beach Villas",
+                  "location": "Kata Beach, Phuket",
+                  "type": "villa",
+                  "typeLabel": "Villa",
+                  "stars": 4,
+                  "rating": 4.7,
+                  "reviews": 396,
+                  "image": "/images/hotels/beach-villa.webp",
+                  "imageAlt": "A beach villa with a pool facing the sea in Phuket",
+                  "amenities": [
+                    {
+                      "id": "beach",
+                      "icon": "PiUmbrella",
+                      "label": "Beachfront"
+                    },
+                    {
+                      "id": "pool",
+                      "icon": "PiSwimmingPool",
+                      "label": "Private pool"
+                    },
+                    {
+                      "id": "wifi",
+                      "icon": "PiWifiHigh",
+                      "label": "Free Wi-Fi"
+                    }
+                  ],
+                  "price": 18900,
+                  "url": "/book-now"
+                }
+              ]
+            },
+            "TravelHotels2": {
+              "label": "Where you will stay",
+              "title": "Hotels we have",
+              "titleHighlight": "checked ourselves",
+              "text": "Overwater villas, heritage palaces and quiet lodges, each one visited by our team before we book it for you.",
+              "nightLabel": "/ night",
+              "fromLabel": "From",
+              "reviewsLabel": "({count})",
+              "currency": "₹",
+              "buttonText": "Enquire",
+              "moreText": "View All Hotels",
+              "moreUrl": "/hotels"
+            }
+          }
+        },
+        "Gallery": {
+          "variants": {
+            "TravelGallery1": {
+              "label": "Through their lens",
+              "title": "Moments from",
+              "titleHighlight": "our travellers",
+              "text": "Photos our travellers shared after trips we planned. Tap any photo to see it large.",
+              "filterLabel": "Filter photos by kind of place",
+              "allLabel": "All Photos",
+              "filters": [
+                {
+                  "id": "mountains",
+                  "label": "Mountains"
+                },
+                {
+                  "id": "coast",
+                  "label": "Coast & Islands"
+                },
+                {
+                  "id": "culture",
+                  "label": "Culture"
+                },
+                {
+                  "id": "wild",
+                  "label": "Wild Places"
+                }
+              ],
+              "openLabel": "Open photo",
+              "closeLabel": "Close photo",
+              "previousLabel": "Previous photo",
+              "nextLabel": "Next photo",
+              "counterLabel": "{current} / {total}",
+              "items": [
+                {
+                  "id": "balloons-sunrise",
+                  "category": "wild",
+                  "title": "Balloons at sunrise",
+                  "place": "Cappadocia, Turkey",
+                  "image": "/images/gallery/balloons-sunrise.webp",
+                  "imageAlt": "Hot air balloons over valleys at sunrise",
+                  "tall": false
+                },
+                {
+                  "id": "pagoda-cherry-blossom",
+                  "category": "culture",
+                  "title": "Spring in Kyoto",
+                  "place": "Kyoto, Japan",
+                  "image": "/images/gallery/pagoda-cherry-blossom.webp",
+                  "imageAlt": "A pagoda behind cherry blossoms in Kyoto",
+                  "tall": true
+                },
+                {
+                  "id": "iceland-waterfalls",
+                  "category": "mountains",
+                  "title": "The falls of the north",
+                  "place": "South Iceland",
+                  "image": "/images/gallery/iceland-waterfalls.webp",
+                  "imageAlt": "Waterfalls running down green Icelandic cliffs",
+                  "tall": false
+                },
+                {
+                  "id": "santorini-blue-dome",
+                  "category": "coast",
+                  "title": "Blue domes of Oia",
+                  "place": "Santorini, Greece",
+                  "image": "/images/gallery/santorini-blue-dome.webp",
+                  "imageAlt": "A blue church dome above the sea in Santorini",
+                  "tall": true
+                },
+                {
+                  "id": "beds-under-stars",
+                  "category": "wild",
+                  "title": "A night under the stars",
+                  "place": "Spiti Valley, India",
+                  "image": "/images/gallery/beds-under-stars.webp",
+                  "imageAlt": "Beds set outside under a starry sky",
+                  "tall": false
+                },
+                {
+                  "id": "hawa-mahal",
+                  "category": "culture",
+                  "title": "Palace of Winds",
+                  "place": "Jaipur, India",
+                  "image": "/images/gallery/hawa-mahal.webp",
+                  "imageAlt": "The pink facade of the Hawa Mahal in Jaipur",
+                  "tall": true
+                },
+                {
+                  "id": "ladakh-confluence",
+                  "category": "mountains",
+                  "title": "Where two rivers meet",
+                  "place": "Nimmu, Ladakh",
+                  "image": "/images/gallery/ladakh-confluence.webp",
+                  "imageAlt": "Two rivers meeting between bare mountains in Ladakh",
+                  "tall": false
+                },
+                {
+                  "id": "vik-sea-stack",
+                  "category": "coast",
+                  "title": "Sea stacks at Vík",
+                  "place": "Vík, Iceland",
+                  "image": "/images/gallery/vik-sea-stack.webp",
+                  "imageAlt": "Black sea stacks off the coast of Iceland",
+                  "tall": true
+                },
+                {
+                  "id": "backwater-houseboat",
+                  "category": "coast",
+                  "title": "Houseboat morning",
+                  "place": "Alleppey, Kerala",
+                  "image": "/images/gallery/backwater-houseboat.webp",
+                  "imageAlt": "A houseboat on calm Kerala backwaters",
+                  "tall": false
+                },
+                {
+                  "id": "limestone-karsts",
+                  "category": "coast",
+                  "title": "Karst islands",
+                  "place": "Ha Long Bay, Vietnam",
+                  "image": "/images/gallery/limestone-karsts.webp",
+                  "imageAlt": "Limestone islands rising from green water",
+                  "tall": true
+                },
+                {
+                  "id": "elephants-on-road",
+                  "category": "wild",
+                  "title": "Right of way",
+                  "place": "Amboseli, Kenya",
+                  "image": "/images/gallery/elephants-on-road.webp",
+                  "imageAlt": "Elephants crossing a dirt road in Kenya",
+                  "tall": false
+                },
+                {
+                  "id": "eiffel-reflection",
+                  "category": "culture",
+                  "title": "Paris after rain",
+                  "place": "Paris, France",
+                  "image": "/images/gallery/eiffel-reflection.webp",
+                  "imageAlt": "The Eiffel Tower reflected in a puddle",
+                  "tall": true
+                }
+              ]
+            },
+            "TravelGallery2": {
+              "label": "Travel gallery",
+              "title": "Moments from",
+              "titleHighlight": "our travellers",
+              "text": "A few of the places our travellers saw this year. Tap any photo to see it large.",
+              "buttonText": "View Full Gallery",
+              "buttonUrl": "/gallery",
+              "openLabel": "Open photo",
+              "closeLabel": "Close photo",
+              "previousLabel": "Previous photo",
+              "nextLabel": "Next photo",
+              "counterLabel": "{current} / {total}"
+            }
+          }
+        },
+        "Faq": {
+          "variants": {
+            "TravelFaq1": {
+              "label": "Questions & answers",
+              "title": "Everything you",
+              "titleHighlight": "may want to know",
+              "text": "Cannot find your answer? Call or write to us and a travel expert will reply within one working day.",
+              "categories": [
+                {
+                  "id": "all",
+                  "label": "All Questions"
+                },
+                {
+                  "id": "booking",
+                  "label": "Booking"
+                },
+                {
+                  "id": "payments",
+                  "label": "Payments"
+                },
+                {
+                  "id": "documents",
+                  "label": "Visas & Documents"
+                },
+                {
+                  "id": "on-trip",
+                  "label": "During the Trip"
+                }
+              ],
+              "items": [
+                {
+                  "id": "faq-1",
+                  "category": "booking",
+                  "question": "Can you change a tour to suit us?",
+                  "answer": "Yes. Every tour on our site is a starting point. We can add or remove days, change hotels, slow the pace or add experiences, and the price is updated before you book."
+                },
+                {
+                  "id": "faq-2",
+                  "category": "booking",
+                  "question": "How far ahead should we book?",
+                  "answer": "For most trips, two to three months is ideal. For peak seasons such as Christmas, cherry blossom in Japan or summer in Europe, book four to six months ahead for the best hotels."
+                },
+                {
+                  "id": "faq-3",
+                  "category": "payments",
+                  "question": "How do payments work?",
+                  "answer": "You pay 20% to confirm your trip and the rest 30 days before departure. We accept UPI, cards, net banking and bank transfer, and you receive a receipt for every payment."
+                },
+                {
+                  "id": "faq-4",
+                  "category": "payments",
+                  "question": "Can we pay in instalments?",
+                  "answer": "Yes. Once your deposit is paid, you can split the balance into monthly payments at no extra cost, as long as it is complete 30 days before you fly."
+                },
+                {
+                  "id": "faq-5",
+                  "category": "documents",
+                  "question": "Do you help with visas?",
+                  "answer": "Yes. We send a checklist for your destination, fill in the forms, book appointments and check your documents before they are submitted."
+                },
+                {
+                  "id": "faq-6",
+                  "category": "documents",
+                  "question": "Is travel insurance included?",
+                  "answer": "Insurance is not included by default, but we strongly advise it and can add a policy that covers health, delays, lost baggage and cancellation."
+                },
+                {
+                  "id": "faq-7",
+                  "category": "on-trip",
+                  "question": "What if something goes wrong while we travel?",
+                  "answer": "Call our 24/7 support number. A real person answers in English, Hindi or Tamil and sorts out late flights, lost bags or a room that is not right."
+                },
+                {
+                  "id": "faq-8",
+                  "category": "on-trip",
+                  "question": "Will someone meet us at the airport?",
+                  "answer": "On every tour a driver meets you at arrivals with your name on a sign, and transfers between cities are arranged for you."
+                }
+              ]
+            },
+            "TravelFaq2": {
+              "label": "Good to know",
+              "title": "Quick answers",
+              "titleHighlight": "before you write",
+              "text": "The questions travellers ask us most often.",
+              "items": [
+                {
+                  "id": "quick-1",
+                  "question": "How quickly will you reply?",
+                  "answer": "We answer every enquiry within one working day, and usually within a few hours during office time."
+                },
+                {
+                  "id": "quick-2",
+                  "question": "Is there a fee for planning?",
+                  "answer": "No. Planning and changes before you book are free. You only pay when you decide to confirm your trip."
+                },
+                {
+                  "id": "quick-3",
+                  "question": "Can I visit your office?",
+                  "answer": "Of course. Our studio in Connaught Place is open Monday to Saturday from 9:30 am to 7:00 pm; call ahead and your expert will be there."
+                },
+                {
+                  "id": "quick-4",
+                  "question": "Do you plan group and corporate trips?",
+                  "answer": "Yes. We plan weddings abroad, family reunions, school trips and company offsites for groups of 10 to 200 people."
+                }
+              ]
+            }
+          }
+        },
+        "Contact": {
+          "variants": {
+            "TravelContact1": {
+              "id": "contact",
+              "label": "Contact us",
+              "title": "Let us plan",
+              "titleHighlight": "something wonderful",
+              "text": "Call, write or drop by our studio in Connaught Place. Tell us a little about your trip and an expert will get back to you within a day.",
+              "map": {
+                "title": "Map of the Voyara studio in Connaught Place, New Delhi",
+                "url": "https://www.google.com/maps?q=Connaught+Place,+New+Delhi&output=embed"
+              }
+            }
+          }
+        },
+        "EnquiryForm": {
+          "variants": {
+            "TravelEnquiryForm1": {
+              "fields": {
+                "name": {
+                  "label": "Full name",
+                  "placeholder": "Your name"
+                },
+                "email": {
+                  "label": "E-mail",
+                  "placeholder": "you@example.com"
+                },
+                "phone": {
+                  "label": "Phone",
+                  "placeholder": "+91 98765 43210"
+                },
+                "trip": {
+                  "label": "Kind of trip",
+                  "placeholder": "Choose one"
+                },
+                "message": {
+                  "label": "Your message",
+                  "placeholder": "Where would you like to go, when, and who is travelling?"
+                }
+              },
+              "tripOptions": [
+                "Honeymoon",
+                "Family holiday",
+                "Adventure trip",
+                "Luxury escape",
+                "Group or corporate trip",
+                "Something else"
+              ],
+              "button": "Send Enquiry",
+              "sending": "Sending…",
+              "successTitle": "Thank you, {name}!",
+              "success": "Your message is with our team. A travel expert will reply within one working day.",
+              "closeLabel": "Close message"
+            }
+          }
+        },
+        "Booking": {
+          "variants": {
+            "TravelBooking1": {
+              "label": "Book your tour",
+              "title": "Reserve your place in",
+              "titleHighlight": "a few steps",
+              "text": "Choose a tour, a date and the number of travellers. No payment now: we confirm availability and prices first.",
+              "fields": {
+                "name": {
+                  "label": "Full name",
+                  "placeholder": "Your name"
+                },
+                "email": {
+                  "label": "E-mail",
+                  "placeholder": "you@example.com"
+                },
+                "phone": {
+                  "label": "Phone",
+                  "placeholder": "+91 98765 43210"
+                },
+                "tour": {
+                  "label": "Tour",
+                  "placeholder": "Choose a tour"
+                },
+                "date": {
+                  "label": "Start date"
+                },
+                "guests": {
+                  "label": "Travellers",
+                  "placeholder": "How many?"
+                },
+                "message": {
+                  "label": "Anything we should know? (optional)",
+                  "placeholder": "Room preferences, food needs, a special occasion…"
+                }
+              },
+              "guestOptions": [
+                "1 traveller",
+                "2 travellers",
+                "3 travellers",
+                "4 travellers",
+                "5+ travellers"
+              ],
+              "button": "Request Booking",
+              "sending": "Sending…",
+              "successTitle": "Thank you, {name}!",
+              "success": "Your booking request is in. We will confirm availability and send the details within one working day.",
+              "closeLabel": "Close message",
+              "side": {
+                "title": "Why book with Voyara",
+                "items": [
+                  {
+                    "id": "no-payment",
+                    "icon": "PiWallet",
+                    "title": "Nothing to pay now",
+                    "text": "Pay 20% only once you are happy with the plan."
+                  },
+                  {
+                    "id": "free-changes",
+                    "icon": "PiArrowsClockwise",
+                    "title": "Free changes",
+                    "text": "Change dates once for free, up to 30 days before you fly."
+                  },
+                  {
+                    "id": "secure",
+                    "icon": "PiLockSimple",
+                    "title": "Safe payments",
+                    "text": "Encrypted payments and a receipt for every rupee."
+                  },
+                  {
+                    "id": "support",
+                    "icon": "PiHeadset",
+                    "title": "24/7 on-trip help",
+                    "text": "A real person answers at any hour while you travel."
+                  }
+                ],
+                "help": {
+                  "icon": "PiPhoneCall",
+                  "title": "Rather talk it through?",
+                  "text": "+91 98110 24680",
+                  "url": "tel:+919811024680"
+                }
+              }
+            }
+          }
+        },
+        "Promises": {
+          "variants": {
+            "TravelPromises1": {
+              "label": "Our promise",
+              "title": "Book with",
+              "titleHighlight": "complete peace of mind",
+              "items": [
+                {
+                  "id": "price",
+                  "icon": "PiTag",
+                  "title": "Best price promise",
+                  "text": "Find the same trip cheaper within 24 hours and we match it."
+                },
+                {
+                  "id": "deposit",
+                  "icon": "PiWallet",
+                  "title": "Only 20% to confirm",
+                  "text": "The balance is due 30 days before you fly, with no extra fees."
+                },
+                {
+                  "id": "changes",
+                  "icon": "PiArrowsClockwise",
+                  "title": "One free change",
+                  "text": "Move your dates once at no cost, up to 30 days before departure."
+                },
+                {
+                  "id": "licensed",
+                  "icon": "PiCertificate",
+                  "title": "Licensed & insured",
+                  "text": "Approved by the Ministry of Tourism and members of IATA and TAAI."
+                },
+                {
+                  "id": "support",
+                  "icon": "PiHeadset",
+                  "title": "24/7 on-trip help",
+                  "text": "A real person answers your call at any hour, wherever you are."
+                },
+                {
+                  "id": "refund",
+                  "icon": "PiShieldCheck",
+                  "title": "Protected money",
+                  "text": "Your payments are held safely and refunded if we ever cancel."
+                }
+              ],
+              "note": "Every booking is covered by our clear cancellation policy, written in plain words with no small print."
+            }
+          }
+        },
+        "Openings": {
+          "variants": {
+            "TravelOpenings1": {
+              "label": "Open roles",
+              "title": "Come plan journeys",
+              "titleHighlight": "with us",
+              "text": "Do not see your role? Write to us anyway; we always want to meet people who love travel.",
+              "applyText": "Apply Now",
+              "applyUrl": "/contact-us",
+              "items": [
+                {
+                  "id": "designer",
+                  "title": "Senior Travel Designer, Europe",
+                  "team": "Journeys",
+                  "location": "New Delhi",
+                  "type": "Full time",
+                  "text": "Plan tailor-made trips across Europe for couples and families, from the first call to the welcome home."
+                },
+                {
+                  "id": "adventure",
+                  "title": "Adventure Trip Specialist",
+                  "team": "Journeys",
+                  "location": "New Delhi or Leh",
+                  "type": "Full time",
+                  "text": "Design and run our Himalayan road trips and treks, working closely with guides and camps."
+                },
+                {
+                  "id": "operations",
+                  "title": "Operations Executive",
+                  "team": "Operations",
+                  "location": "New Delhi",
+                  "type": "Full time",
+                  "text": "Book hotels, transfers and guides, and keep every detail of a traveller's trip on track."
+                },
+                {
+                  "id": "content",
+                  "title": "Travel Content Writer",
+                  "team": "Marketing",
+                  "location": "Remote, India",
+                  "type": "Part time",
+                  "text": "Write destination guides, journal stories and the letters our travellers look forward to."
+                }
+              ]
+            }
+          }
+        },
+        "TravelTips": {
+          "variants": {
+            "TravelTravelTips1": {
+              "label": "Before you fly",
+              "title": "A short guide to",
+              "titleHighlight": "travelling well",
+              "text": "The advice our experts give every traveller, gathered by topic.",
+              "image": "/images/common/map-and-glasses.webp",
+              "imageAlt": "A paper map with sunglasses and a notebook",
+              "tabs": [
+                {
+                  "id": "packing",
+                  "icon": "PiSuitcaseRolling",
+                  "label": "Packing",
+                  "title": "Pack light, pack smart",
+                  "text": "A carry-on and a day bag are enough for most trips of up to two weeks if you plan outfits rather than items.",
+                  "items": [
+                    "Two colours that go together",
+                    "Layers instead of thick jackets",
+                    "One pair of walking shoes",
+                    "Toiletries in one clear pouch",
+                    "A copy of every document",
+                    "A light scarf or shawl"
+                  ]
+                },
+                {
+                  "id": "documents",
+                  "icon": "PiIdentificationCard",
+                  "label": "Visas & Documents",
+                  "title": "Papers in order",
+                  "text": "Most problems at the airport come from documents. Check these at least six weeks before you fly.",
+                  "items": [
+                    "Passport valid 6 months after return",
+                    "Visa approved and printed",
+                    "Return ticket and hotel bookings",
+                    "Travel insurance certificate",
+                    "Two passport photos",
+                    "Emergency contacts written down"
+                  ]
+                },
+                {
+                  "id": "money",
+                  "icon": "PiCurrencyCircleDollar",
+                  "label": "Money",
+                  "title": "Spend without stress",
+                  "text": "Carry a mix of payment options and tell your bank about your trip before you leave.",
+                  "items": [
+                    "A forex card in local currency",
+                    "One credit card as backup",
+                    "Some cash for the first day",
+                    "Bank told about travel dates",
+                    "Know the local tipping custom",
+                    "Keep cards in two places"
+                  ]
+                },
+                {
+                  "id": "health",
+                  "icon": "PiFirstAidKit",
+                  "label": "Health & Safety",
+                  "title": "Stay well on the road",
+                  "text": "A little preparation keeps small problems small, especially on long flights and in hot climates.",
+                  "items": [
+                    "Vaccines checked with a doctor",
+                    "Medicines in their boxes",
+                    "A small first aid kit",
+                    "Water bottle with a filter",
+                    "Sunscreen and insect repellent",
+                    "Insurance helpline saved"
+                  ]
+                },
+                {
+                  "id": "etiquette",
+                  "icon": "PiHandshake",
+                  "label": "Local Customs",
+                  "title": "Travel as a good guest",
+                  "text": "Learning a few customs opens doors, and local people notice and appreciate the effort.",
+                  "items": [
+                    "Learn hello and thank you",
+                    "Dress modestly at temples",
+                    "Ask before taking portraits",
+                    "Respect quiet hours",
+                    "Buy from local makers",
+                    "Leave places as you found them"
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        "LegalContent": {
+          "variants": {
+            "TravelLegal1": {
+              "updated": "Last updated: 1 December 2026",
+              "items": [
+                {
+                  "id": "collect",
+                  "title": "What we collect",
+                  "paragraphs": [
+                    "When you plan or book a trip we collect the details we need to arrange it: your name, contact details, travel dates, passport details where a booking needs them, and any preferences you share, such as food needs or room type."
+                  ],
+                  "points": [
+                    "Contact details: name, e-mail, phone and address",
+                    "Travel details: dates, travellers, destinations and preferences",
+                    "Booking details: passport, visa and payment records"
+                  ]
+                },
+                {
+                  "id": "use",
+                  "title": "How we use your details",
+                  "paragraphs": [
+                    "We use your details only to plan, book and support your trip, to send receipts and travel documents, and, if you agree, to send our monthly letter. We never sell your details."
+                  ]
+                },
+                {
+                  "id": "share",
+                  "title": "Who we share them with",
+                  "paragraphs": [
+                    "We share only what each partner needs to deliver your trip: airlines, hotels, transfer companies, guides, visa offices and insurers. Each is bound to keep your details safe and to use them only for your booking."
+                  ]
+                },
+                {
+                  "id": "keep",
+                  "title": "How long we keep them",
+                  "paragraphs": [
+                    "We keep booking records for eight years, as Indian tax law requires. Enquiries that do not become bookings are deleted after two years."
+                  ]
+                },
+                {
+                  "id": "rights",
+                  "title": "Your rights",
+                  "paragraphs": [
+                    "You can ask to see, correct or delete the details we hold about you, or to stop receiving our letter, at any time."
+                  ],
+                  "points": [
+                    "Write to privacy@voyara.in",
+                    "We reply within 30 days",
+                    "There is no charge for a request"
+                  ]
+                },
+                {
+                  "id": "cookies",
+                  "title": "Cookies",
+                  "paragraphs": [
+                    "Our website uses a small number of cookies to remember your choices and to understand which pages are useful. You can turn them off in your browser settings."
+                  ]
+                }
+              ]
+            },
+            "TravelLegal2": {
+              "updated": "Last updated: 1 December 2026",
+              "items": [
+                {
+                  "id": "booking",
+                  "title": "Making a booking",
+                  "paragraphs": [
+                    "A booking is confirmed when we receive your deposit and send you a written confirmation. Please check every detail on it, including the spelling of names, which must match your passports."
+                  ]
+                },
+                {
+                  "id": "prices",
+                  "title": "Prices and payment",
+                  "paragraphs": [
+                    "Prices are per person on twin sharing unless stated otherwise and include the taxes shown. A deposit of 20% confirms the booking; the balance is due 30 days before departure."
+                  ],
+                  "points": [
+                    "Deposit: 20% of the trip price",
+                    "Balance: 30 days before departure",
+                    "Bookings within 30 days: full payment"
+                  ]
+                },
+                {
+                  "id": "changes",
+                  "title": "Changes by you",
+                  "paragraphs": [
+                    "You may change your travel dates once without a fee up to 30 days before departure. Later changes, or changes to flights and hotels that charge their own fees, are passed on at cost."
+                  ]
+                },
+                {
+                  "id": "our-changes",
+                  "title": "Changes by us",
+                  "paragraphs": [
+                    "Rarely, we may need to change a hotel or a part of the route. We will offer an equal or better choice, or a refund of the part that changes."
+                  ]
+                },
+                {
+                  "id": "documents",
+                  "title": "Passports, visas and health",
+                  "paragraphs": [
+                    "You are responsible for valid passports, visas and any required vaccinations. We help you prepare them, but the final decision on a visa rests with the embassy."
+                  ]
+                },
+                {
+                  "id": "liability",
+                  "title": "Our responsibility",
+                  "paragraphs": [
+                    "We take care to choose reliable partners and are responsible for the services we arrange. We are not responsible for events beyond our control, such as weather, strikes or government actions."
+                  ]
+                }
+              ]
+            },
+            "TravelLegal3": {
+              "updated": "Last updated: 1 December 2026",
+              "items": [
+                {
+                  "id": "how",
+                  "title": "How to cancel",
+                  "paragraphs": [
+                    "Write to bookings@voyara.in or call your travel expert. Your cancellation takes effect on the day we receive it in writing, and we confirm it within one working day."
+                  ]
+                },
+                {
+                  "id": "charges",
+                  "title": "Cancellation charges",
+                  "paragraphs": [
+                    "The charge depends on how long before departure you cancel, counted from the first day of the trip."
+                  ],
+                  "points": [
+                    "More than 60 days: deposit kept, the rest refunded",
+                    "60 to 31 days: 40% of the trip price",
+                    "30 to 15 days: 70% of the trip price",
+                    "Less than 15 days: 100% of the trip price"
+                  ]
+                },
+                {
+                  "id": "flights",
+                  "title": "Flights and special fares",
+                  "paragraphs": [
+                    "Airline tickets, visa fees and some special hotel rates are non-refundable once issued. We will always tell you before booking which parts of a trip are non-refundable."
+                  ]
+                },
+                {
+                  "id": "refunds",
+                  "title": "Refunds",
+                  "paragraphs": [
+                    "Refunds are paid to the original payment method within 14 working days of the cancellation, once suppliers have returned their part."
+                  ]
+                },
+                {
+                  "id": "ours",
+                  "title": "If we cancel",
+                  "paragraphs": [
+                    "If we must cancel your trip, you receive a full refund of everything you paid, or the choice of another trip of equal value."
+                  ]
+                },
+                {
+                  "id": "insurance",
+                  "title": "Insurance",
+                  "paragraphs": [
+                    "Travel insurance with cancellation cover can protect you against most of these charges. We recommend buying it at the time of booking."
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        "Sitemap": {
+          "variants": {
+            "TravelSitemap1": {
+              "label": "Sitemap",
+              "title": "Every page,",
+              "titleHighlight": "in one place",
+              "groups": [
+                {
+                  "id": "company",
+                  "title": "Company",
+                  "icon": "PiBuildings",
+                  "links": [
+                    {
+                      "id": "home",
+                      "label": "Home",
+                      "url": "/"
+                    },
+                    {
+                      "id": "about-us",
+                      "label": "About Us",
+                      "url": "/about-us"
+                    },
+                    {
+                      "id": "team",
+                      "label": "Our Team",
+                      "url": "/team"
+                    },
+                    {
+                      "id": "testimonials",
+                      "label": "Reviews",
+                      "url": "/testimonials"
+                    },
+                    {
+                      "id": "careers",
+                      "label": "Careers",
+                      "url": "/careers"
+                    }
+                  ]
+                },
+                {
+                  "id": "explore",
+                  "title": "Explore",
+                  "icon": "PiCompass",
+                  "links": [
+                    {
+                      "id": "experiences",
+                      "label": "Travel Experiences",
+                      "url": "/experiences"
+                    },
+                    {
+                      "id": "gallery",
+                      "label": "Gallery",
+                      "url": "/gallery"
+                    },
+                    {
+                      "id": "blog",
+                      "label": "Travel Journal",
+                      "url": "/blog"
+                    },
+                    {
+                      "id": "blog-details",
+                      "label": "Journal Story",
+                      "url": "/blog/blog-details"
+                    }
+                  ]
+                },
+                {
+                  "id": "trips",
+                  "title": "Tours & Stays",
+                  "icon": "PiSuitcaseRolling",
+                  "links": [
+                    {
+                      "id": "tours",
+                      "label": "Tour Packages",
+                      "url": "/tours"
+                    },
+                    {
+                      "id": "tour-details",
+                      "label": "Swiss Alps & Lakes Escape",
+                      "url": "/tours/tour-details"
+                    },
+                    {
+                      "id": "hotels",
+                      "label": "Hotels & Stays",
+                      "url": "/hotels"
+                    }
+                  ]
+                },
+                {
+                  "id": "services",
+                  "title": "Services",
+                  "icon": "PiAirplaneTilt",
+                  "links": [
+                    {
+                      "id": "services",
+                      "label": "Our Services",
+                      "url": "/services"
+                    },
+                    {
+                      "id": "service-details",
+                      "label": "Flight Booking",
+                      "url": "/services/service-details"
+                    },
+                    {
+                      "id": "how-it-works",
+                      "label": "How It Works",
+                      "url": "/how-it-works"
+                    }
+                  ]
+                },
+                {
+                  "id": "plan",
+                  "title": "Plan & Book",
+                  "icon": "PiMapTrifold",
+                  "links": [
+                    {
+                      "id": "book-now",
+                      "label": "Book a Tour",
+                      "url": "/book-now"
+                    },
+                    {
+                      "id": "travel-guide",
+                      "label": "Travel Guide",
+                      "url": "/travel-guide"
+                    },
+                    {
+                      "id": "contact-us",
+                      "label": "Contact Us",
+                      "url": "/contact-us"
+                    }
+                  ]
+                },
+                {
+                  "id": "help",
+                  "title": "Help & Legal",
+                  "icon": "PiInfo",
+                  "links": [
+                    {
+                      "id": "faq",
+                      "label": "FAQ",
+                      "url": "/faq"
+                    },
+                    {
+                      "id": "privacy-policy",
+                      "label": "Privacy Policy",
+                      "url": "/privacy-policy"
+                    },
+                    {
+                      "id": "terms-and-conditions",
+                      "label": "Terms & Conditions",
+                      "url": "/terms-and-conditions"
+                    },
+                    {
+                      "id": "cancellation-policy",
+                      "label": "Cancellation Policy",
+                      "url": "/cancellation-policy"
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        "NotFound": {
+          "variants": {
+            "TravelNotFound1": {
+              "code": "404",
+              "label": "Page not found",
+              "title": "Looks like you have",
+              "titleHighlight": "wandered off the map",
+              "text": "The page you were looking for has moved or never existed. Let us get you back on the road.",
+              "image": "/images/common/not-found-desert.webp",
+              "imageAlt": "A lone road crossing an empty desert at dusk",
+              "primaryButton": {
+                "text": "Back to Home",
+                "url": "/"
+              },
+              "secondaryButton": {
+                "text": "Browse Tours",
+                "url": "/tours"
+              },
+              "seo": {
+                "title": "Page Not Found",
+                "description": "The page you were looking for could not be found."
+              }
+            }
+          }
+        }
+      },
+      "templateComponents": {
+        "template-1": {
+          "shared": {
+            "Header": "TravelHeader1",
+            "Footer": "common.Footer"
+          },
+          "pages": {
+            "home": {
+              "components": [
+                {
+                  "key": "Hero",
+                  "component": "TravelHero1"
+                },
+                {
+                  "key": "AboutUs",
+                  "component": "TravelAboutUs1"
+                },
+                {
+                  "key": "Tours",
+                  "component": "TravelTours1"
+                },
+                {
+                  "key": "Experiences",
+                  "component": "TravelExperiences1"
+                },
+                {
+                  "key": "Why",
+                  "component": "TravelWhy1"
+                },
+                {
+                  "key": "Stats",
+                  "component": "TravelStats1"
+                },
+                {
+                  "key": "Hotels",
+                  "component": "TravelHotels2"
+                },
+                {
+                  "key": "Gallery",
+                  "component": "TravelGallery2"
+                },
+                {
+                  "key": "Blogs",
+                  "component": "TravelBlogs1"
+                },
+                {
+                  "key": "Testimonials",
+                  "component": "TravelTestimonials1"
+                },
+                {
+                  "key": "Cta",
+                  "component": "TravelCta1"
+                }
+              ]
+            },
+            "about-us": {
+              "components": [
+                {
+                  "key": "AboutUs",
+                  "component": "TravelAboutUs1"
+                },
+                {
+                  "key": "Values",
+                  "component": "TravelValues1"
+                },
+                {
+                  "key": "Stats",
+                  "component": "TravelStats1"
+                },
+                {
+                  "key": "Timeline",
+                  "component": "TravelTimeline1"
+                },
+                {
+                  "key": "Team",
+                  "component": "TravelTeam1"
+                },
+                {
+                  "key": "Testimonials",
+                  "component": "TravelTestimonials1"
+                },
+                {
+                  "key": "Cta",
+                  "component": "TravelCta1"
+                }
+              ]
+            },
+            "tours": {
+              "components": [
+                {
+                  "key": "Tours",
+                  "component": "TravelTours2"
+                },
+                {
+                  "key": "Cta",
+                  "component": "TravelCta1"
+                }
+              ]
+            },
+            "tours/[slug]": {
+              "components": [
+                {
+                  "key": "TourDetail",
+                  "component": "TravelTourDetail1"
+                },
+                {
+                  "key": "Tours",
+                  "component": "TravelTours3"
+                }
+              ]
+            },
+            "services": {
+              "components": [
+                {
+                  "key": "Services",
+                  "component": "TravelServices1"
+                },
+                {
+                  "key": "Process",
+                  "component": "TravelProcess1"
+                },
+                {
+                  "key": "Why",
+                  "component": "TravelWhy1"
+                },
+                {
+                  "key": "Cta",
+                  "component": "TravelCta1"
+                }
+              ]
+            },
+            "services/[slug]": {
+              "components": [
+                {
+                  "key": "ServiceOverview",
+                  "component": "TravelServiceOverview1"
+                },
+                {
+                  "key": "ServiceIncludes",
+                  "component": "TravelServiceIncludes1"
+                },
+                {
+                  "key": "RelatedServices",
+                  "component": "TravelRelatedServices1"
+                }
+              ]
+            },
+            "experiences": {
+              "components": [
+                {
+                  "key": "Experiences",
+                  "component": "TravelExperiences2"
+                },
+                {
+                  "key": "Testimonials",
+                  "component": "TravelTestimonials1"
+                }
+              ]
+            },
+            "hotels": {
+              "components": [
+                {
+                  "key": "Hotels",
+                  "component": "TravelHotels1"
+                },
+                {
+                  "key": "Cta",
+                  "component": "TravelCta1"
+                }
+              ]
+            },
+            "gallery": {
+              "components": [
+                {
+                  "key": "Gallery",
+                  "component": "TravelGallery1"
+                },
+                {
+                  "key": "Cta",
+                  "component": "TravelCta1"
+                }
+              ]
+            },
+            "team": {
+              "components": [
+                {
+                  "key": "Team",
+                  "component": "TravelTeam1"
+                },
+                {
+                  "key": "Values",
+                  "component": "TravelValues1"
+                },
+                {
+                  "key": "Cta",
+                  "component": "TravelCta1"
+                }
+              ]
+            },
+            "testimonials": {
+              "components": [
+                {
+                  "key": "Reviews",
+                  "component": "TravelReviews1"
+                },
+                {
+                  "key": "Stats",
+                  "component": "TravelStats1"
+                },
+                {
+                  "key": "Cta",
+                  "component": "TravelCta1"
+                }
+              ]
+            },
+            "faq": {
+              "components": [
+                {
+                  "key": "Faq",
+                  "component": "TravelFaq1"
+                },
+                {
+                  "key": "Cta",
+                  "component": "TravelCta1"
+                }
+              ]
+            },
+            "blog": {
+              "components": [
+                {
+                  "key": "BlogGrid",
+                  "component": "TravelBlogGrid1"
+                },
+                {
+                  "key": "Newsletter",
+                  "component": "TravelNewsletter1"
+                }
+              ]
+            },
+            "blog/[slug]": {
+              "components": [
+                {
+                  "key": "BlogDetail",
+                  "component": "TravelBlogDetail1"
+                },
+                {
+                  "key": "Blogs",
+                  "component": "TravelBlogs2"
+                }
+              ]
+            },
+            "contact-us": {
+              "components": [
+                {
+                  "key": "Contact",
+                  "component": "TravelContact1"
+                },
+                {
+                  "key": "Faq",
+                  "component": "TravelFaq2"
+                }
+              ]
+            },
+            "book-now": {
+              "components": [
+                {
+                  "key": "Booking",
+                  "component": "TravelBooking1"
+                },
+                {
+                  "key": "Promises",
+                  "component": "TravelPromises1"
+                }
+              ]
+            },
+            "how-it-works": {
+              "components": [
+                {
+                  "key": "Process",
+                  "component": "TravelProcess1"
+                },
+                {
+                  "key": "Promises",
+                  "component": "TravelPromises1"
+                },
+                {
+                  "key": "Faq",
+                  "component": "TravelFaq2"
+                },
+                {
+                  "key": "Cta",
+                  "component": "TravelCta1"
+                }
+              ]
+            },
+            "careers": {
+              "components": [
+                {
+                  "key": "Values",
+                  "component": "TravelValues2"
+                },
+                {
+                  "key": "Openings",
+                  "component": "TravelOpenings1"
+                },
+                {
+                  "key": "Cta",
+                  "component": "TravelCta1"
+                }
+              ]
+            },
+            "travel-guide": {
+              "components": [
+                {
+                  "key": "TravelTips",
+                  "component": "TravelTravelTips1"
+                },
+                {
+                  "key": "Blogs",
+                  "component": "TravelBlogs2"
+                },
+                {
+                  "key": "Newsletter",
+                  "component": "TravelNewsletter1"
+                }
+              ]
+            },
+            "privacy-policy": {
+              "components": [
+                {
+                  "key": "LegalContent",
+                  "component": "TravelLegal1"
+                }
+              ]
+            },
+            "terms-and-conditions": {
+              "components": [
+                {
+                  "key": "LegalContent",
+                  "component": "TravelLegal2"
+                }
+              ]
+            },
+            "cancellation-policy": {
+              "components": [
+                {
+                  "key": "LegalContent",
+                  "component": "TravelLegal3"
+                }
+              ]
+            },
+            "sitemap": {
+              "components": [
+                {
+                  "key": "Sitemap",
+                  "component": "TravelSitemap1"
+                }
+              ]
+            },
+            "not-found": {
+              "components": [
+                {
+                  "key": "NotFound",
+                  "component": "TravelNotFound1"
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}

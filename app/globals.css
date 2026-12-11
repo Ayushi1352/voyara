@@ -1,0 +1,61 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-primary: Arial, sans-serif;
+  --font-display: Georgia, serif;
+
+  /* Voyara theme: deep lagoon green, warm sand pages and a sunset copper for every action */
+  /* Deep lagoon green (the dark bands and the footer), a lighter tone for blocks on it, and the lines on it */
+  --color-ink: #0f2e33;
+  --color-ink-deep: #0a2226;
+  --color-ink-card: #183d43;
+  --color-ink-line: #2b5157;
+  /* Sunset copper (buttons, highlights), a deeper tone for hover and small words, light on green, pale for tints */
+  --color-brand: #b8561f;
+  --color-brand-deep: #96441a;
+  --color-brand-light: #f2a46b;
+  --color-brand-soft: #fbeee4;
+  /* Gold for the rating stars, sea green for good news (sent forms, included items) and a red for what is not included */
+  --color-gold: #e3a533;
+  --color-sea: #1f8a70;
+  --color-sea-soft: #e1f3ed;
+
+  /* Text */
+  --color-text: #1f2b2d;
+  --color-text-soft: #5b6668;
+  --color-text-muted: #8b9496;
+  --color-white: #ffffff;
+  /* light text on green, softer for paragraphs, and faint for lines and chips */
+  --color-chalk: #f7f3ec;
+  --color-chalk-75: rgba(247, 243, 236, 0.75);
+  --color-chalk-55: rgba(247, 243, 236, 0.55);
+  --color-chalk-30: rgba(247, 243, 236, 0.3);
+  --color-chalk-14: rgba(247, 243, 236, 0.14);
+  --color-chalk-7: rgba(247, 243, 236, 0.07);
+
+  /* Backgrounds and borders */
+  --color-bg-main: #ffffff;
+  /* warm sand: every other band of a page */
+  --color-bg-tint: #f7f2ea;
+  --color-bg-card: #ffffff;
+  --color-border: #e9e2d6;
+  --color-border-strong: #d3c9b9;
+
+  /* Shadows and overlays */
+  --color-shadow-soft: rgba(15, 46, 51, 0.07);
+  --color-shadow: rgba(15, 46, 51, 0.14);
+  --color-overlay: rgba(10, 34, 38, 0.6);
+  /* the photo shades: almost solid green where text sits, clear where the photo shows */
+  --color-ink-deep-90: rgba(10, 34, 38, 0.9);
+  --color-ink-deep-70: rgba(10, 34, 38, 0.7);
+  --color-ink-deep-45: rgba(10, 34, 38, 0.45);
+  --color-ink-deep-20: rgba(10, 34, 38, 0.2);
+  --color-ink-deep-0: rgba(10, 34, 38, 0);
+  /* the gallery viewer behind the open photo */
+  --color-ink-deep-95: rgba(10, 34, 38, 0.95);
+  /* white over photos: frosted chips and buttons */
+  --color-white-20: rgba(255, 255, 255, 0.2);
+  --color-white-12: rgba(255, 255, 255, 0.12);
+}
