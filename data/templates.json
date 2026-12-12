@@ -644,10 +644,7 @@
                     "icon": "PiClock",
                     "text": "Mon to Sat, 9:30 am to 7:00 pm"
                   }
-                ],
-                "linkText": "Book Your Tour",
-                "linkUrl": "/book-your-tour",
-                "linkIcon": "PiSuitcaseRolling"
+                ]
               }
             }
           }

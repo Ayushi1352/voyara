@@ -20,7 +20,7 @@ const barPadding = "px-4 sm:px-6 md:px-10 lg:px-[max(6rem,calc((100%-112rem)/2))
 /**
  * Fixed over the top of every page. Every page starts with a photo (the home slider or the banner of an inner page), so at
  * the top the header is see-through: white logo and links over the photo, and from 1024px up a slim bar above it with
- * the phone, the e-mail, the hours and on the right the "Book a Tour" link, split from the menu by a faint line.
+ * the phone, the e-mail and the hours, split from the menu by a faint line.
  * Once the page scrolls the slim bar folds away and the menu bar turns white with green links and a soft shadow.
  * Links: the current page (and its detail pages) copper with a small dot under it, the others turn copper on hover.
  * The copper pill button sits on the right. Phones and tablets get a round menu button that slides in a green
@@ -77,10 +77,6 @@ export const Header = ({ data, company }: Props) => {
               </span>
             );
           })}
-          <Link href={data.topBar.linkUrl} className="ml-auto flex items-center gap-[0.8rem] font-semibold text-[var(--color-white)] transition-colors hover:text-[var(--color-brand-light)]">
-            <Icon name={data.topBar.linkIcon} className="size-[1.5rem] text-[var(--color-brand-light)]" />
-            {data.topBar.linkText}
-          </Link>
         </div>
       </div>
 

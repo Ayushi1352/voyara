@@ -99,9 +99,6 @@ export interface HeaderData {
   buttonUrl: string;
   topBar: {
     items: TopBarItem[];
-    linkText: string;
-    linkUrl: string;
-    linkIcon: string;
   };
 }
 
