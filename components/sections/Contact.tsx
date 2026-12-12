@@ -13,7 +13,7 @@ type Props = {
 
 /**
  * The contact page. From 1024px up on the left the heading and the contact details as sand cards two by two (a copper
- * round icon above the title and the lines; the ones with a link turn deep green on hover); on the right the form in a
+ * round icon above the title and the lines; every card turns deep green on hover); on the right the form in a
  * white card with a soft shadow. Both columns end on the same line: the cards and the form's message box grow to fill.
  * Under both the map across the width with round corners. Tablets: the heading, the details two by two (icon beside the
  * text), the form, the map; phones the same, the details one under the other.
@@ -42,11 +42,11 @@ export const Contact = ({ data, form, company }: Props) => {
                     </span>
                   </>
                 );
-                const card = "group flex h-full items-center gap-4 lg:flex-col lg:items-start lg:justify-center rounded-2xl bg-[var(--color-bg-tint)] p-4 transition-colors duration-300 lg:gap-[1.4rem] lg:rounded-[2rem] lg:p-[2.2rem]";
+                const card = "group flex h-full items-center gap-4 lg:flex-col lg:items-start lg:justify-center rounded-2xl bg-[var(--color-bg-tint)] p-4 transition-colors duration-300 hover:bg-[var(--color-ink)] lg:gap-[1.4rem] lg:rounded-[2rem] lg:p-[2.2rem]";
                 return (
                   <li key={item.id} data-reveal data-reveal-delay={index * 80} className="min-w-0">
                     {item.url ? (
-                      <a href={item.url} {...external(item.url)} className={`${card} hover:bg-[var(--color-ink)]`}>
+                      <a href={item.url} {...external(item.url)} className={card}>
                         {body}
                       </a>
                     ) : (
