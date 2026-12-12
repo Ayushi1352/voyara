@@ -55,10 +55,10 @@ export const Team = ({ data, limit, tone = "main" }: Props) => {
                   </li>
                 ))}
               </ul>
-              <div className="absolute inset-x-2 bottom-2 rounded-2xl bg-[var(--color-white)] p-3 sm:inset-x-3 sm:bottom-3 sm:p-4 lg:inset-x-[1.6rem] lg:bottom-[1.6rem] lg:rounded-[1.8rem] lg:p-[2rem]">
-                <p className="truncate font-display text-[1.1rem] font-semibold leading-tight text-[var(--color-ink)] sm:text-[1.3rem] lg:text-[2.2rem]">{member.name}</p>
-                <p className="mt-0.5 truncate font-sans text-[0.72rem] text-[var(--color-text-soft)] sm:text-[0.8rem] lg:mt-[0.3rem] lg:text-[1.1rem]">{member.role}</p>
-                <p className="mt-2 inline-flex max-w-full rounded-full bg-[var(--color-brand-soft)] px-2.5 py-0.5 font-sans text-[0.65rem] font-bold text-[var(--color-brand-deep)] sm:text-[0.72rem] lg:mt-[1rem] lg:px-[1.2rem] lg:py-[0.4rem] lg:text-[0.95rem]">
+              <div className="absolute inset-x-2 bottom-2 rounded-2xl bg-[var(--color-white)] px-3 py-2 sm:inset-x-3 sm:bottom-3 sm:px-3.5 sm:py-2.5 lg:inset-x-[1.2rem] lg:bottom-[1.2rem] lg:rounded-[1.6rem] lg:px-[1.6rem] lg:py-[1.1rem]">
+                <p className="truncate font-display text-[1.05rem] font-semibold leading-tight text-[var(--color-ink)] sm:text-[1.15rem] lg:text-[1.8rem]">{member.name}</p>
+                <p className="mt-0.5 truncate font-sans text-[0.72rem] text-[var(--color-text-soft)] sm:text-[0.8rem] lg:mt-[0.1rem] lg:text-[1.05rem]">{member.role}</p>
+                <p className="mt-1.5 flex w-fit max-w-full rounded-full bg-[var(--color-brand-soft)] px-2.5 py-0.5 font-sans text-[0.65rem] font-bold text-[var(--color-brand-deep)] sm:text-[0.72rem] lg:mt-[0.6rem] lg:px-[1rem] lg:py-[0.25rem] lg:text-[0.9rem]">
                   <span className="truncate">{member.speciality}</span>
                 </p>
               </div>
