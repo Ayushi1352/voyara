@@ -57,7 +57,7 @@ export const HeroSection = ({ data }: Props) => {
       />
       <span aria-hidden="true" className="absolute inset-x-0 bottom-0 -z-10 hidden h-[40rem] bg-[linear-gradient(0deg,var(--color-ink-deep-70)_0%,var(--color-ink-deep-0)_100%)] lg:block" />
 
-      <div className={`${container} flex flex-col pb-6 pt-32 sm:pb-8 sm:pt-36 lg:min-h-[78rem] lg:pb-[5rem] lg:pt-[20rem]`}>
+      <div className={`${container} flex flex-col pb-6 pt-32 sm:pb-8 sm:pt-36 lg:min-h-[66rem] lg:pb-[6rem] lg:pt-[15rem]`}>
         <div className="flex flex-1 items-center gap-[6rem]">
           <div className="min-w-0 flex-1">
             {data.slides.map((slide, slideIndex) =>

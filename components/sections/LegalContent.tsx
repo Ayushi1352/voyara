@@ -37,7 +37,7 @@ export const LegalContent = ({ data }: Props) => {
         <div className="min-w-0 space-y-8 lg:space-y-[5rem]">
           {data.items.map((item, index) => (
             <article key={item.id} id={item.id} className="scroll-mt-24 lg:scroll-mt-[11rem]">
-              <h2 className="flex items-baseline gap-3 font-display text-[1.6rem] font-semibold leading-tight text-[var(--color-ink)] lg:gap-[1.6rem] lg:text-[3.2rem]">
+              <h2 className="flex items-baseline gap-3 font-display text-[length:min(1.6rem,calc((100vw_-_2rem)/12))] font-semibold leading-tight text-[var(--color-ink)] lg:gap-[1.6rem] lg:text-[3.2rem]">
                 <span className="font-sans text-[0.9rem] font-bold text-[var(--color-brand)] lg:text-[1.4rem]">{String(index + 1).padStart(2, "0")}</span>
                 {item.title}
               </h2>

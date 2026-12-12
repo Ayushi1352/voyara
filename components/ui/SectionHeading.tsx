@@ -16,7 +16,7 @@ type Props = {
 */
 
 /** Size of every section title (Cormorant is a small-bodied serif, so it is set larger than a sans would be) */
-export const titleSize = "text-[length:clamp(1.85rem,7.4vw,2.35rem)] leading-[1.12] md:text-[2.7rem] lg:text-[4.2rem] lg:leading-[1.1]";
+export const titleSize = "text-[length:clamp(min(calc((100vw_-_2rem)/10.8),1.85rem),7.4vw,2.35rem)] leading-[1.12] md:text-[2.7rem] lg:text-[4.2rem] lg:leading-[1.1]";
 
 /** Size of the text under a title */
 export const introSize = "text-[0.98rem] leading-[1.7] lg:text-[1.3rem] lg:leading-[2.2rem]";

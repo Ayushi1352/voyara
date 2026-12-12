@@ -29,7 +29,7 @@ export const Faq = ({ data, tone = "main" }: Props) => {
   const firstOpen = open ?? shown[0]?.id;
 
   const list = (
-    <ul className="space-y-3 lg:space-y-[1.6rem]">
+    <ul className="space-y-3 lg:space-y-[1.4rem]">
       {shown.map((item) => {
         const isOpen = item.id === firstOpen;
         return (
@@ -40,7 +40,9 @@ export const Faq = ({ data, tone = "main" }: Props) => {
                 aria-expanded={isOpen}
                 aria-controls={`faq-${item.id}`}
                 onClick={() => setOpen(isOpen ? "" : item.id)}
-                className="flex w-full items-center justify-between gap-4 p-4 text-left sm:p-5 lg:gap-[2.4rem] lg:px-[3.2rem] lg:py-[2.6rem]"
+                className={`flex w-full items-center justify-between gap-4 px-4 pt-4 text-left sm:px-5 sm:pt-5 lg:gap-[2.4rem] lg:px-[3.2rem] lg:pt-[2.2rem] ${
+                  isOpen ? "pb-2 sm:pb-2.5 lg:pb-[1rem]" : "pb-4 sm:pb-5 lg:pb-[2.2rem]"
+                }`}
               >
                 <span className="font-display text-[1.2rem] font-semibold leading-snug text-[var(--color-ink)] lg:text-[2rem]">{item.question}</span>
                 <span
@@ -54,7 +56,7 @@ export const Faq = ({ data, tone = "main" }: Props) => {
             </h3>
             <div id={`faq-${item.id}`} className={`grid transition-[grid-template-rows] duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] ${isOpen ? "grid-rows-[1fr]" : "grid-rows-[0fr]"}`}>
               <div className="overflow-hidden">
-                <p className="px-4 pb-5 font-sans text-[0.92rem] leading-[1.7] text-[var(--color-text-soft)] sm:px-5 lg:px-[3.2rem] lg:pb-[3rem] lg:pr-[10rem] lg:text-[1.25rem] lg:leading-[2.1rem]">{item.answer}</p>
+                <p className="px-4 pb-4 font-sans text-[0.92rem] leading-[1.7] text-[var(--color-text-soft)] sm:px-5 sm:pb-5 lg:px-[3.2rem] lg:pb-[2.2rem] lg:pr-[10rem] lg:text-[1.25rem] lg:leading-[2.1rem]">{item.answer}</p>
               </div>
             </div>
           </li>
@@ -84,7 +86,7 @@ export const Faq = ({ data, tone = "main" }: Props) => {
               </button>
             ))}
           </div>
-          <div className="mx-auto mt-6 max-w-[52rem] lg:mt-[3.6rem] lg:max-w-[100rem]">{list}</div>
+          <div className="mx-auto mt-6 max-w-[52rem] lg:mt-[3.6rem] lg:max-w-[86rem]">{list}</div>
         </div>
       </section>
     );

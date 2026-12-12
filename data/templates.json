@@ -30,28 +30,28 @@
           "icon": "PiPhoneCall",
           "title": "Call our experts",
           "lines": [
-            "+91 98110 24680"
+            "+1 0000000000"
           ],
-          "url": "tel:+919811024680"
+          "url": "tel:+10000000000"
         },
         {
           "id": "email",
           "icon": "PiEnvelopeSimple",
           "title": "Write to us",
           "lines": [
-            "hello@voyara.in"
+            "info@xyz.com"
           ],
-          "url": "mailto:hello@voyara.in"
+          "url": "mailto:info@xyz.com"
         },
         {
           "id": "address",
           "icon": "PiMapPin",
           "title": "Visit our studio",
           "lines": [
-            "4th Floor, Regal Building,",
-            "Connaught Place, New Delhi 110001"
+            "123 Main Street,",
+            "New York, NY 10001"
           ],
-          "url": "https://maps.google.com/?q=Connaught+Place+New+Delhi"
+          "url": "https://www.google.com/maps/search/?api=1&query=123+Main+Street+New+York+NY+10001"
         },
         {
           "id": "hours",
@@ -127,7 +127,7 @@
       "title": "Our Services",
       "seo": {
         "title": "Services",
-        "description": "Flights, hotels, visas, cruises, road trips, guided tours, insurance and honeymoons: everything a trip needs, arranged by Voyara."
+        "description": "Flights, hotels, visas, cruises, road trips, guided tours, insurance and airport transfers: everything a trip needs, arranged by Voyara."
       },
       "paths": [
         {
@@ -255,7 +255,7 @@
       ]
     },
     "faqBreadcrumb": {
-      "title": "Questions & Answers",
+      "title": "FAQ",
       "seo": {
         "title": "FAQ",
         "description": "Answers about booking with Voyara, payments, visas, changes and what happens while you travel."
@@ -268,7 +268,7 @@
         },
         {
           "id": "faq",
-          "label": "Questions & Answers"
+          "label": "FAQ"
         }
       ]
     },
@@ -291,7 +291,7 @@
       ]
     },
     "blogDetailBreadcrumb": {
-      "title": "Journal Story",
+      "title": "Journal Details",
       "seo": {
         "title": "How to Pack Light for Two Weeks Away",
         "description": "A Voyara travel expert's guide to packing one carry-on for a two-week trip, with a list you can copy."
@@ -305,11 +305,11 @@
         {
           "id": "blog",
           "label": "Journal",
-          "url": "/blog"
+          "url": "/journal"
         },
         {
           "id": "blog-details",
-          "label": "Journal Story"
+          "label": "Journal Details"
         }
       ]
     },
@@ -317,7 +317,7 @@
       "title": "Contact Us",
       "seo": {
         "title": "Contact Us",
-        "description": "Call, write or visit Voyara in Connaught Place, New Delhi. Our travel experts reply within one working day."
+        "description": "Call, write or visit Voyara on Main Street, New York. Our travel experts reply within one working day."
       },
       "paths": [
         {
@@ -334,7 +334,7 @@
     "bookNowBreadcrumb": {
       "title": "Book Your Tour",
       "seo": {
-        "title": "Book Now",
+        "title": "Book Your Tour",
         "description": "Book a Voyara tour: choose your trip, date and guests, and a travel expert confirms the details within a day."
       },
       "paths": [
@@ -513,7 +513,7 @@
         {
           "id": "testimonials",
           "label": "Reviews",
-          "url": "/testimonials"
+          "url": "/reviews"
         },
         {
           "id": "how-it-works",
@@ -651,7 +651,7 @@
                 {
                   "id": "blog",
                   "label": "Journal",
-                  "url": "/blog"
+                  "url": "/journal"
                 },
                 {
                   "id": "contact-us",
@@ -660,20 +660,20 @@
                 }
               ],
               "buttonText": "Book Your Tour",
-              "buttonUrl": "/book-now",
+              "buttonUrl": "/book-your-tour",
               "topBar": {
                 "items": [
                   {
                     "id": "phone",
                     "icon": "PiPhoneCall",
-                    "text": "+91 98110 24680",
-                    "url": "tel:+919811024680"
+                    "text": "+1 0000000000",
+                    "url": "tel:+10000000000"
                   },
                   {
                     "id": "email",
                     "icon": "PiEnvelopeSimple",
-                    "text": "hello@voyara.in",
-                    "url": "mailto:hello@voyara.in"
+                    "text": "info@xyz.com",
+                    "url": "mailto:info@xyz.com"
                   },
                   {
                     "id": "hours",
@@ -681,8 +681,8 @@
                     "text": "Mon to Sat, 9:30 am to 7:00 pm"
                   }
                 ],
-                "linkText": "Book a Tour",
-                "linkUrl": "/book-now",
+                "linkText": "Book Your Tour",
+                "linkUrl": "/book-your-tour",
                 "linkIcon": "PiSuitcaseRolling"
               }
             }
@@ -727,7 +727,7 @@
               },
               "secondaryButton": {
                 "text": "Book Your Tour",
-                "url": "/book-now"
+                "url": "/book-your-tour"
               },
               "previousLabel": "Previous slide",
               "nextLabel": "Next slide",
@@ -1204,9 +1204,9 @@
                   "role": "Gurugram",
                   "image": "/images/testimonials/client-1.webp",
                   "imageAlt": "Portrait of Riya & Kabir Malhotra",
-                  "text": "Every detail felt considered, from our private pool villa to the driver who knew quiet Ubud. We simply turned up and enjoyed the finest honeymoon imaginable.",
+                  "text": "Every detail felt considered, from our private pool villa to the driver who knew quiet Ubud. We simply turned up and enjoyed an unforgettable island escape.",
                   "stars": 5,
-                  "trip": "Honeymoon in Bali"
+                  "trip": "Bali Island Escape"
                 },
                 {
                   "id": "review-2",
@@ -1311,7 +1311,7 @@
               "titleHighlight": "your next trip",
               "readMoreText": "Read story",
               "buttonText": "All Stories",
-              "buttonUrl": "/blog"
+              "buttonUrl": "/journal"
             },
             "TravelBlogs2": {
               "label": "Keep reading",
@@ -1355,7 +1355,7 @@
                   "category": "Travel Tips",
                   "date": "02 Dec 2026",
                   "readTime": "6 min read",
-                  "url": "/blog/blog-details"
+                  "url": "/journal/journal-details"
                 },
                 {
                   "id": "street-food",
@@ -1366,7 +1366,7 @@
                   "category": "Food & Culture",
                   "date": "24 Nov 2026",
                   "readTime": "8 min read",
-                  "url": "/blog/blog-details"
+                  "url": "/journal/journal-details"
                 },
                 {
                   "id": "northern-lights",
@@ -1377,7 +1377,7 @@
                   "category": "Destinations",
                   "date": "15 Nov 2026",
                   "readTime": "7 min read",
-                  "url": "/blog/blog-details"
+                  "url": "/journal/journal-details"
                 },
                 {
                   "id": "scenic-trains",
@@ -1388,7 +1388,7 @@
                   "category": "Destinations",
                   "date": "06 Nov 2026",
                   "readTime": "5 min read",
-                  "url": "/blog/blog-details"
+                  "url": "/journal/journal-details"
                 },
                 {
                   "id": "road-trip",
@@ -1399,7 +1399,7 @@
                   "category": "Adventure",
                   "date": "28 Oct 2026",
                   "readTime": "9 min read",
-                  "url": "/blog/blog-details"
+                  "url": "/journal/journal-details"
                 },
                 {
                   "id": "island-hopping",
@@ -1410,7 +1410,7 @@
                   "category": "Travel Tips",
                   "date": "19 Oct 2026",
                   "readTime": "6 min read",
-                  "url": "/blog/blog-details"
+                  "url": "/journal/journal-details"
                 }
               ]
             }
@@ -1510,25 +1510,25 @@
                     "id": "tips",
                     "label": "Travel Tips",
                     "count": 14,
-                    "url": "/blog"
+                    "url": "/journal"
                   },
                   {
                     "id": "food",
                     "label": "Food & Culture",
                     "count": 9,
-                    "url": "/blog"
+                    "url": "/journal"
                   },
                   {
                     "id": "destinations",
                     "label": "Destinations",
                     "count": 21,
-                    "url": "/blog"
+                    "url": "/journal"
                   },
                   {
                     "id": "adventure",
                     "label": "Adventure",
                     "count": 7,
-                    "url": "/blog"
+                    "url": "/journal"
                   }
                 ],
                 "recentTitle": "Recent stories",
@@ -1537,7 +1537,7 @@
                   "title": "Ready to book your next trip?",
                   "text": "Choose a tour, a date and your group, and a travel expert confirms the details within a day.",
                   "buttonText": "Book Your Tour",
-                  "buttonUrl": "/book-now"
+                  "buttonUrl": "/book-your-tour"
                 }
               }
             }
@@ -1554,7 +1554,7 @@
               "imageAlt": "Clouds glowing gold over the sea at sunset",
               "primaryButton": {
                 "text": "Book Your Tour",
-                "url": "/book-now"
+                "url": "/book-your-tour"
               },
               "secondaryButton": {
                 "text": "Talk to an Expert",
@@ -2052,14 +2052,14 @@
                 ],
                 "button": {
                   "text": "Book This Tour",
-                  "url": "/book-now"
+                  "url": "/book-your-tour"
                 },
                 "note": "No payment now. We hold your place for 48 hours while you decide.",
                 "help": {
                   "icon": "PiPhoneCall",
                   "title": "Questions about this tour?",
-                  "text": "+91 98110 24680",
-                  "url": "tel:+919811024680"
+                  "text": "+1 0000000000",
+                  "url": "tel:+10000000000"
                 }
               }
             }
@@ -2138,12 +2138,12 @@
                   "url": "/services/service-details"
                 },
                 {
-                  "id": "honeymoon-planning",
-                  "icon": "PiHeart",
-                  "title": "Honeymoon Planning",
-                  "text": "Private villas, surprises and slow days for two, planned around your wedding dates.",
-                  "image": "/images/services/honeymoon-planning.webp",
-                  "imageAlt": "A couple on a beach at sunset",
+                  "id": "airport-transfers",
+                  "icon": "PiCarProfile",
+                  "title": "Airport Transfers",
+                  "text": "A private car and a friendly driver waiting at arrivals, tracking your flight if it lands late.",
+                  "image": "/images/services/airport-transfers.webp",
+                  "imageAlt": "A driver in a dark suit at the wheel of a car, with the route on a phone",
                   "url": "/services/service-details"
                 }
               ]
@@ -2228,8 +2228,8 @@
                 "icon": "PiHeadset",
                 "title": "Need help choosing?",
                 "text": "Talk to a travel expert, Monday to Saturday from 9:30 am to 7:00 pm.",
-                "linkText": "+91 98110 24680",
-                "url": "tel:+919811024680"
+                "linkText": "+1 0000000000",
+                "url": "tel:+10000000000"
               }
             }
           }
@@ -2380,7 +2380,7 @@
                     }
                   ],
                   "price": 48500,
-                  "url": "/book-now"
+                  "url": "/book-your-tour"
                 },
                 {
                   "id": "forest-chalet",
@@ -2411,7 +2411,7 @@
                     }
                   ],
                   "price": 32900,
-                  "url": "/book-now"
+                  "url": "/book-your-tour"
                 },
                 {
                   "id": "desert-camp",
@@ -2442,7 +2442,7 @@
                     }
                   ],
                   "price": 14500,
-                  "url": "/book-now"
+                  "url": "/book-your-tour"
                 },
                 {
                   "id": "heritage-palace",
@@ -2473,7 +2473,7 @@
                     }
                   ],
                   "price": 38900,
-                  "url": "/book-now"
+                  "url": "/book-your-tour"
                 },
                 {
                   "id": "palm-pool-resort",
@@ -2504,7 +2504,7 @@
                     }
                   ],
                   "price": 21900,
-                  "url": "/book-now"
+                  "url": "/book-your-tour"
                 },
                 {
                   "id": "beach-villa",
@@ -2535,7 +2535,7 @@
                     }
                   ],
                   "price": 18900,
-                  "url": "/book-now"
+                  "url": "/book-your-tour"
                 }
               ]
             },
@@ -2548,7 +2548,7 @@
               "fromLabel": "From",
               "reviewsLabel": "({count})",
               "currency": "₹",
-              "buttonText": "Enquire",
+              "buttonText": "Contact Us",
               "moreText": "View All Hotels",
               "moreUrl": "/hotels"
             }
@@ -2811,7 +2811,7 @@
                 {
                   "id": "quick-3",
                   "question": "Can I visit your office?",
-                  "answer": "Of course. Our studio in Connaught Place is open Monday to Saturday from 9:30 am to 7:00 pm; call ahead and your expert will be there."
+                  "answer": "Of course. Our studio on Main Street, New York is open Monday to Saturday from 9:30 am to 7:00 pm; call ahead and your expert will be there."
                 },
                 {
                   "id": "quick-4",
@@ -2829,10 +2829,10 @@
               "label": "Contact us",
               "title": "Let us plan",
               "titleHighlight": "something wonderful",
-              "text": "Call, write or drop by our studio in Connaught Place. Tell us a little about your trip and an expert will get back to you within a day.",
+              "text": "Call, write or drop by our studio on Main Street, New York. Tell us a little about your trip and an expert will get back to you within a day.",
               "map": {
-                "title": "Map of the Voyara studio in Connaught Place, New Delhi",
-                "url": "https://www.google.com/maps?q=Connaught+Place,+New+Delhi&output=embed"
+                "title": "Map of the Voyara studio at 123 Main Street, New York",
+                "url": "https://maps.google.com/maps?q=123%20Main%20Street%20New%20York%20NY%2010001&z=15&output=embed"
               }
             }
           }
@@ -2851,7 +2851,7 @@
                 },
                 "phone": {
                   "label": "Phone",
-                  "placeholder": "+91 98765 43210"
+                  "placeholder": "+1 0000000000"
                 },
                 "trip": {
                   "label": "Kind of trip",
@@ -2896,7 +2896,7 @@
                 },
                 "phone": {
                   "label": "Phone",
-                  "placeholder": "+91 98765 43210"
+                  "placeholder": "+1 0000000000"
                 },
                 "tour": {
                   "label": "Tour",
@@ -2957,8 +2957,8 @@
                 "help": {
                   "icon": "PiPhoneCall",
                   "title": "Rather talk it through?",
-                  "text": "+91 98110 24680",
-                  "url": "tel:+919811024680"
+                  "text": "+1 0000000000",
+                  "url": "tel:+10000000000"
                 }
               }
             }
@@ -3192,7 +3192,7 @@
                     "You can ask to see, correct or delete the details we hold about you, or to stop receiving our letter, at any time."
                   ],
                   "points": [
-                    "Write to privacy@voyara.in",
+                    "Write to info@xyz.com",
                     "We reply within 30 days",
                     "There is no charge for a request"
                   ]
@@ -3265,7 +3265,7 @@
                   "id": "how",
                   "title": "How to cancel",
                   "paragraphs": [
-                    "Write to bookings@voyara.in or call your travel expert. Your cancellation takes effect on the day we receive it in writing, and we confirm it within one working day."
+                    "Write to info@xyz.com or call your travel expert. Your cancellation takes effect on the day we receive it in writing, and we confirm it within one working day."
                   ]
                 },
                 {
@@ -3343,7 +3343,7 @@
                     {
                       "id": "testimonials",
                       "label": "Reviews",
-                      "url": "/testimonials"
+                      "url": "/reviews"
                     },
                     {
                       "id": "careers",
@@ -3358,11 +3358,6 @@
                   "icon": "PiCompass",
                   "links": [
                     {
-                      "id": "experiences",
-                      "label": "Travel Experiences",
-                      "url": "/experiences"
-                    },
-                    {
                       "id": "gallery",
                       "label": "Gallery",
                       "url": "/gallery"
@@ -3370,12 +3365,12 @@
                     {
                       "id": "blog",
                       "label": "Travel Journal",
-                      "url": "/blog"
+                      "url": "/journal"
                     },
                     {
                       "id": "blog-details",
-                      "label": "Journal Story",
-                      "url": "/blog/blog-details"
+                      "label": "Journal Details",
+                      "url": "/journal/journal-details"
                     }
                   ]
                 },
@@ -3430,13 +3425,8 @@
                   "links": [
                     {
                       "id": "book-now",
-                      "label": "Book a Tour",
-                      "url": "/book-now"
-                    },
-                    {
-                      "id": "travel-guide",
-                      "label": "Travel Guide",
-                      "url": "/travel-guide"
+                      "label": "Book Your Tour",
+                      "url": "/book-your-tour"
                     },
                     {
                       "id": "contact-us",
@@ -3692,24 +3682,16 @@
                   "component": "TravelTeam1"
                 },
                 {
-                  "key": "Values",
-                  "component": "TravelValues1"
-                },
-                {
                   "key": "Cta",
                   "component": "TravelCta1"
                 }
               ]
             },
-            "testimonials": {
+            "reviews": {
               "components": [
                 {
                   "key": "Reviews",
                   "component": "TravelReviews1"
-                },
-                {
-                  "key": "Stats",
-                  "component": "TravelStats1"
                 },
                 {
                   "key": "Cta",
@@ -3729,7 +3711,7 @@
                 }
               ]
             },
-            "blog": {
+            "journal": {
               "components": [
                 {
                   "key": "BlogGrid",
@@ -3741,7 +3723,7 @@
                 }
               ]
             },
-            "blog/[slug]": {
+            "journal/[slug]": {
               "components": [
                 {
                   "key": "BlogDetail",
@@ -3765,7 +3747,7 @@
                 }
               ]
             },
-            "book-now": {
+            "book-your-tour": {
               "components": [
                 {
                   "key": "Booking",

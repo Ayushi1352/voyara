@@ -23,8 +23,8 @@ const barPadding = "px-4 sm:px-6 md:px-10 lg:px-[max(6rem,calc((100%-112rem)/2))
  * the phone, the e-mail, the hours and on the right the "Book a Tour" link, split from the menu by a faint line.
  * Once the page scrolls the slim bar folds away and the menu bar turns white with green links and a soft shadow.
  * Links: the current page (and its detail pages) copper with a small dot under it, the others turn copper on hover.
- * The copper "Plan My Trip" pill sits on the right. Phones and tablets get a round menu button that slides in a green
- * drawer from the right: the links compact so all of them fit, the button and the "Book a Tour" link at its foot.
+ * The copper pill button sits on the right. Phones and tablets get a round menu button that slides in a green
+ * drawer from the right: the links compact so all of them fit, and the action button at its foot.
  */
 export const Header = ({ data, company }: Props) => {
   const pathname = usePathname();
@@ -190,18 +190,10 @@ export const Header = ({ data, company }: Props) => {
             </li>
           ))}
         </ul>
-        <div className="shrink-0 space-y-3 border-t border-[var(--color-ink-line)] p-4">
+        <div className="shrink-0 border-t border-[var(--color-ink-line)] p-4">
           <Link href={data.buttonUrl} onClick={close} className={`${buttonClass} h-12 w-full gap-2 rounded-full text-[0.95rem]`}>
             {data.buttonText}
             <Icon name="PiArrowRightBold" className={`${buttonArrow} size-5`} />
-          </Link>
-          <Link
-            href={data.topBar.linkUrl}
-            onClick={close}
-            className="flex items-center justify-center gap-2 font-sans text-[0.9rem] font-semibold text-[var(--color-chalk)] transition-colors hover:text-[var(--color-brand-light)]"
-          >
-            <Icon name={data.topBar.linkIcon} className="size-4 text-[var(--color-brand-light)]" />
-            {data.topBar.linkText}
           </Link>
         </div>
       </nav>

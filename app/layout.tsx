@@ -52,7 +52,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       // Every size on the page is in rem, so it all scales together.
       className={`${cormorant.variable} ${manrope.variable} h-full text-[16px] lg:text-[length:min(15.5px,calc(100vw/124))] scroll-smooth antialiased [&_:where(a[href],button:not(:disabled),select,summary,label[for],[role=button])]:cursor-pointer motion-reduce:scroll-auto motion-reduce:[&_*]:!duration-[0.01ms] motion-reduce:[&_*]:![animation-play-state:paused]`}
     >
-      <body className="min-h-full bg-[var(--color-bg-main)] font-sans text-[var(--color-text)] selection:bg-[var(--color-brand)] selection:text-[var(--color-white)]">
+      <body className="min-h-full bg-[var(--color-ink)] font-sans text-[var(--color-text)] selection:bg-[var(--color-brand)] selection:text-[var(--color-white)]">
         {/*
           The whole site sits in one frame as wide as the screen, so every background (header, sections, footer) fills it
           even on wide screens or when the browser is zoomed out; the content inside stays at most 1920px wide and centred
@@ -60,7 +60,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           so none of them can widen the page.
           --section-gap is the space above and below every section: 48px on every screen, phones to wide desktops.
         */}
-        <div className="relative flex min-h-screen w-full flex-col overflow-x-clip bg-[var(--color-bg-main)] [--section-gap:48px]">
+        <div className="relative flex w-full flex-col overflow-x-clip bg-[var(--color-bg-main)] [--section-gap:48px]">
           <Header data={headerData} company={commonData.company} />
           <ScrollToTop>
             {children}

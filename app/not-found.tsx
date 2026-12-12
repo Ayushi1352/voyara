@@ -11,7 +11,7 @@ export default function NotFoundPage() {
   if (!sectionData) return null;
 
   return (
-    <main className="relative isolate flex flex-1 items-center overflow-hidden bg-[var(--color-ink)]">
+    <main className="relative isolate flex min-h-[75vh] flex-1 items-center overflow-hidden bg-[var(--color-ink)]">
       <NotFound data={sectionData.NotFound?.variants?.TravelNotFound1} />
     </main>
   );

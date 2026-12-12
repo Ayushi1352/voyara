@@ -7,7 +7,7 @@ import { Breadcrumb } from "@/components/common/Breadcrumb";
 import { BlogDetail } from "@/components/sections/BlogDetail";
 import { Blogs } from "@/components/sections/Blogs";
 
-// One common detail page for every story: every card links to /blog/blog-details, the only slug.
+// One common detail page for every story: every card links to /journal/journal-details, the only slug.
 export const metadata: Metadata = { ...(rawData as VoyaraTemplateData).common.blogDetailBreadcrumb?.seo };
 
 /** The slugs of the cards' links in templates.json; any other slug is a 404 */
@@ -17,7 +17,7 @@ export function generateStaticParams() {
   return slugs.map((slug) => ({ slug }));
 }
 
-export default async function BlogDetailsPage({ params }: PageProps<"/blog/[slug]">) {
+export default async function JournalDetailsPage({ params }: PageProps<"/journal/[slug]">) {
   const { slug } = await params;
   if (!slugs.includes(slug)) notFound();
 

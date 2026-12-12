@@ -14,7 +14,7 @@ type Props = {
 };
 
 /**
- * The travel experts: four portraits in a row from 1024px up (two on phones and tablets), with round corners. Over the
+ * The travel experts: four portraits in a row from 1024px up (two on tablets, one on phones), with round corners. Over the
  * foot of each photo a white card with the name in serif letters, the role and the region they plan on a copper chip;
  * on hover the photo zooms in and the round social links rise in at the top right. With `limit` the heading sits on the
  * left and the outlined button on the right.
@@ -35,7 +35,7 @@ export const Team = ({ data, limit, tone = "main" }: Props) => {
             </Link>
           )}
         </div>
-        <ul className="mt-8 grid grid-cols-2 gap-3 sm:gap-5 lg:mt-[4.4rem] lg:grid-cols-4 lg:gap-[2.4rem]">
+        <ul className="mt-8 grid gap-5 sm:grid-cols-2 lg:mt-[4.4rem] lg:grid-cols-4 lg:gap-[2.4rem]">
           {members.map((member, index) => (
             <li key={member.id} data-reveal data-reveal-delay={(index % 4) * 90} className="group relative min-w-0 overflow-hidden rounded-3xl lg:rounded-[2.4rem]">
               <div className="relative aspect-[4/5]">

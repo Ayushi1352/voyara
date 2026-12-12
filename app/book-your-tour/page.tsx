@@ -7,7 +7,7 @@ import { Promises } from "@/components/sections/Promises";
 
 export const metadata: Metadata = { ...(rawData as VoyaraTemplateData).common.bookNowBreadcrumb?.seo };
 
-export default function BookNowPage() {
+export default function BookYourTourPage() {
   const templateData: VoyaraTemplateData = rawData;
   const sectionData = templateData?.categories?.TravelTourism?.sections;
   const commonData = templateData?.common;

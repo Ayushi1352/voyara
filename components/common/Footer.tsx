@@ -14,7 +14,8 @@ type Props = {
 /**
  * Deep green, on every page. Five columns from 1024px up: the logo, the text and round social links; three link lists
  * (picked by id from the header's links, the footer's extra pages and the services, passed in by the layout); and the contact lines
- * with their icons. Tablets show two columns, phones one. A thin line, then the copyright and the small links at the foot.
+ * with their icons. Tablets show Brand + Explore on the first row and Company, Our Services and Get in Touch on the second;
+ * phones stack full-width except Explore and Company side by side. A thin line, then the copyright and the small links at the foot.
  */
 export const Footer = ({ data, company, links }: Props) => {
   const contacts = data.contactIds
@@ -24,8 +25,8 @@ export const Footer = ({ data, company, links }: Props) => {
   return (
     <footer className="bg-[var(--color-ink)] text-[var(--color-chalk-75)]">
       <div className={container}>
-        <div className="grid gap-10 py-14 sm:grid-cols-2 lg:grid-cols-[1.3fr_0.65fr_0.75fr_0.95fr_1.4fr] lg:gap-[4.4rem] lg:py-[7rem]">
-          <div className="min-w-0">
+        <div className="grid grid-cols-2 gap-x-6 gap-y-10 py-14 sm:grid-cols-[0.8fr_0.95fr_1.25fr] sm:gap-x-8 sm:gap-y-10 lg:grid-cols-[1.3fr_0.65fr_0.75fr_0.95fr_1.4fr] lg:gap-[4.4rem] lg:py-[7rem]">
+          <div className="min-w-0 max-sm:col-span-2 sm:max-lg:col-span-2">
             <Link href="/" aria-label={company.logoAlt} className="inline-block">
               <Logo company={company} className="text-[0.95rem] lg:text-[1.5rem]" />
             </Link>
@@ -46,8 +47,8 @@ export const Footer = ({ data, company, links }: Props) => {
             </ul>
           </div>
 
-          {data.linkGroups.map((group) => (
-            <div key={group.id} className="min-w-0">
+          {data.linkGroups.map((group, index) => (
+            <div key={group.id} className={`min-w-0 ${index >= 2 ? "max-sm:col-span-2" : ""}`}>
               <p className="font-display text-[1.45rem] font-semibold text-[var(--color-white)] lg:text-[2.2rem]">{group.title}</p>
               <ul className="mt-4 space-y-3 lg:mt-[2.4rem] lg:space-y-[1.4rem]">
                 {group.linkIds.map((id) => {
@@ -66,7 +67,7 @@ export const Footer = ({ data, company, links }: Props) => {
             </div>
           ))}
 
-          <div className="min-w-0">
+          <div className="min-w-0 max-sm:col-span-2">
             <p className="font-display text-[1.45rem] font-semibold text-[var(--color-white)] lg:text-[2.2rem]">{data.contactTitle}</p>
             <ul className="mt-4 space-y-5 lg:mt-[2.4rem] lg:space-y-[2.2rem]">
               {contacts.map((item) => {

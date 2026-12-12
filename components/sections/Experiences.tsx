@@ -23,7 +23,7 @@ type Props = {
  * "panels" (the home page, on the deep green band): the heading centred in white, then from 1024px up six tall photo
  * panels side by side; the open one is three times as wide and shows its text, the number of tours and a copper link,
  * the others only their title (written upwards) and icon. Pointing at a panel (or moving to it with the keyboard) opens it.
- * Phones and tablets: the panels as tall cards in one row that scrolls sideways, each open.
+ * Phones and tablets: the panels as full-width cards in a responsive grid (one column on phones, two on tablets), each open.
  * "rows" (the experiences page): each style as a row, photo and text side by side, the side of the photo changing
  * from row to row from 1024px up: a copper icon, the title, the text, the points with checks and the copper button.
  */
@@ -76,7 +76,7 @@ export const Experiences = ({ data, items = [], layout = "panels", tone = "main"
     <section className={`bg-[var(--color-ink)] ${sectionSpace}`}>
       <div className={container}>
         <SectionHeading label={data.label} title={data.title} titleHighlight={data.titleHighlight} text={data.text} align="center" tone="light" />
-        <ul className="-mx-4 mt-8 flex snap-x snap-mandatory gap-3 overflow-x-auto px-4 pb-2 sm:-mx-6 sm:px-6 md:-mx-10 md:px-10 lg:mx-0 lg:mt-[4.4rem] lg:h-[56rem] lg:gap-[1.6rem] lg:overflow-visible lg:px-0 lg:pb-0">
+        <ul className="mt-8 grid gap-4 sm:grid-cols-2 lg:mt-[4.4rem] lg:flex lg:h-[56rem] lg:gap-[1.6rem]">
           {items.map((item, index) => {
             const isOpen = index === open;
             return (
@@ -84,18 +84,18 @@ export const Experiences = ({ data, items = [], layout = "panels", tone = "main"
                 key={item.id}
                 onMouseEnter={() => setOpen(index)}
                 onFocus={() => setOpen(index)}
-                className={`relative isolate h-[26rem] w-[78%] shrink-0 snap-start overflow-hidden rounded-3xl transition-[flex-grow] duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] sm:w-[22rem] lg:h-full lg:w-auto lg:min-w-0 lg:shrink lg:basis-0 lg:rounded-[2.4rem] ${
+                className={`relative isolate h-[19.5rem] min-w-0 overflow-hidden rounded-3xl transition-[flex-grow] duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] sm:h-[22rem] lg:h-full lg:shrink lg:basis-0 lg:rounded-[2.4rem] ${
                   isOpen ? "lg:grow-[3.4]" : "lg:grow"
                 }`}
               >
-                <Image src={item.image} alt={item.imageAlt} fill sizes="(min-width: 1024px) 40vw, 80vw" className="-z-20 object-cover" />
-                <span aria-hidden="true" className="absolute inset-0 -z-10 bg-[linear-gradient(0deg,var(--color-ink-deep-90)_0%,var(--color-ink-deep-20)_55%,var(--color-ink-deep-0)_100%)]" />
+                <Image src={item.image} alt={item.imageAlt} fill sizes="(min-width: 1024px) 40vw, (min-width: 640px) 50vw, 100vw" className="-z-20 object-cover" />
+                <span aria-hidden="true" className="absolute inset-0 -z-10 bg-[linear-gradient(0deg,var(--color-ink-deep-90)_0%,var(--color-ink-deep-45)_55%,var(--color-ink-deep-0)_100%)] lg:bg-[linear-gradient(0deg,var(--color-ink-deep-90)_0%,var(--color-ink-deep-20)_55%,var(--color-ink-deep-0)_100%)]" />
                 <Link href={item.url} className="absolute inset-0 flex flex-col justify-end p-5 lg:p-[3rem]">
                   <span className="grid size-11 place-items-center rounded-full bg-[var(--color-brand)] text-[var(--color-white)] lg:size-[5.6rem]">
                     <Icon name={item.icon} className="size-5 lg:size-[2.6rem]" />
                   </span>
                   <span
-                    className={`mt-3 block whitespace-nowrap font-display text-[1.75rem] font-semibold leading-tight text-[var(--color-white)] lg:mt-[1.6rem] lg:text-[3.2rem] ${
+                    className={`mt-3 block font-display text-[1.55rem] font-semibold leading-tight text-[var(--color-white)] sm:text-[1.65rem] lg:mt-[1.6rem] lg:whitespace-nowrap lg:text-[3.2rem] ${
                       isOpen ? "" : "lg:order-first lg:mb-[2rem] lg:mt-0 lg:rotate-180 lg:text-[2.6rem] lg:[writing-mode:vertical-rl]"
                     }`}
                   >
