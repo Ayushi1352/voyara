@@ -1009,7 +1009,6 @@
               "title": "Choose the kind of",
               "titleHighlight": "journey you want",
               "text": "Six ways to travel, each planned by a specialist who loves exactly that.",
-              "toursLabel": "{count} tours",
               "linkText": "See tours",
               "items": [
                 {
@@ -1019,7 +1018,6 @@
                   "text": "Ganga aarti in Varanasi, the hills of Rishikesh and the Char Dham, with stays and darshan planned around you.",
                   "image": "/images/experiences/spiritual.webp",
                   "imageAlt": "Spiritual Journeys with Voyara",
-                  "tours": 22,
                   "url": "/tours"
                 },
                 {
@@ -1029,7 +1027,6 @@
                   "text": "High passes, glacier hikes and rafting, with safety gear and expert guides on every route.",
                   "image": "/images/experiences/adventure.webp",
                   "imageAlt": "Adventure with Voyara",
-                  "tours": 32,
                   "url": "/tours"
                 },
                 {
@@ -1039,7 +1036,6 @@
                   "text": "Connected rooms, gentle pacing and days planned so every age has something to look forward to.",
                   "image": "/images/experiences/family.webp",
                   "imageAlt": "Family Holidays with Voyara",
-                  "tours": 28,
                   "url": "/tours"
                 },
                 {
@@ -1049,7 +1045,6 @@
                   "text": "Morning game drives, tented camps and naturalists who know where the big cats rest.",
                   "image": "/images/experiences/wildlife.webp",
                   "imageAlt": "Wildlife & Safari with Voyara",
-                  "tours": 14,
                   "url": "/tours"
                 },
                 {
@@ -1059,7 +1054,6 @@
                   "text": "Palaces, temples and old quarters with historians and local hosts who bring them to life.",
                   "image": "/images/experiences/culture.webp",
                   "imageAlt": "Culture & Heritage with Voyara",
-                  "tours": 26,
                   "url": "/tours"
                 },
                 {
@@ -1069,7 +1063,6 @@
                   "text": "Suites with a view, private transfers and tables at places that are hard to book.",
                   "image": "/images/experiences/luxury.webp",
                   "imageAlt": "Luxury Escapes with Voyara",
-                  "tours": 19,
                   "url": "/tours"
                 }
               ]

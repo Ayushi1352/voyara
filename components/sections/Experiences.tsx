@@ -7,7 +7,6 @@ import type { ExperiencesData } from "@/types/templates.types";
 import { Icon } from "@/components/ui/Icon";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { container, sectionSpace } from "@/components/ui/classes";
-import { fill } from "@/components/ui/text";
 
 type Props = {
   data?: ExperiencesData;
@@ -15,8 +14,8 @@ type Props = {
 
 /**
  * Travel styles (honeymoon, adventure, family…).
- * On the deep green band: the heading centred in white, then from 1024px up six tall photo
- * panels side by side; the open one is three times as wide and shows its text, the number of tours and a copper link,
+ * On the deep green band: the heading centred in white, then from 1024px up six tall photo panels side by side; the
+ * open one is three times as wide and shows its text and a copper link,
  * the others only their title (written upwards) and icon. Pointing at a panel (or moving to it with the keyboard) opens it.
  * Phones and tablets: the panels as full-width cards in a responsive grid (one column on phones, two on tablets), each open.
  */
@@ -55,12 +54,9 @@ export const Experiences = ({ data }: Props) => {
                   </span>
                   <span className={`block transition-opacity duration-700 starting:opacity-0 ${isOpen ? "" : "lg:hidden"}`}>
                     <span className="mt-2 line-clamp-3 block max-w-[34rem] font-sans text-[0.9rem] leading-[1.6] text-[var(--color-chalk-75)] lg:mt-[1rem] lg:max-w-[44rem] lg:text-[1.25rem] lg:leading-[2rem]">{item.text}</span>
-                    <span className="mt-4 flex items-center gap-4 font-sans text-[0.85rem] font-semibold lg:mt-[2rem] lg:gap-[2rem] lg:text-[1.15rem]">
-                      <span className="text-[var(--color-chalk)]">{fill(data.toursLabel, { count: item.tours })}</span>
-                      <span className="flex items-center gap-1.5 text-[var(--color-brand-light)] lg:gap-[0.6rem]">
-                        {data.linkText}
-                        <Icon name="PiArrowRightBold" className="size-3.5 lg:size-[1.3rem]" />
-                      </span>
+                    <span className="mt-4 flex items-center gap-1.5 font-sans text-[0.85rem] font-semibold text-[var(--color-brand-light)] lg:mt-[2rem] lg:gap-[0.6rem] lg:text-[1.15rem]">
+                      {data.linkText}
+                      <Icon name="PiArrowRightBold" className="size-3.5 lg:size-[1.3rem]" />
                     </span>
                   </span>
                 </Link>

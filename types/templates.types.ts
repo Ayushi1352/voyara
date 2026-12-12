@@ -239,12 +239,10 @@ export interface ExperienceItem {
   text: string;
   image: string;
   imageAlt: string;
-  tours: number;
   url: string;
 }
 
 export interface ExperiencesData extends HeadingData {
-  toursLabel: string;
   linkText: string;
   items: ExperienceItem[];
 }
