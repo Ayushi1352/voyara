@@ -16,7 +16,7 @@ export default function HotelsPage() {
   return (
     <main className="flex-1">
       <Breadcrumb data={commonData.hotelsBreadcrumb} globalUI={commonData.globalUI} />
-      <Hotels data={sectionData.Hotels?.variants?.TravelHotels1} showMeta={false} buttonUrl="/contact-us" />
+      <Hotels data={sectionData.Hotels?.variants?.TravelHotels1} />
       <Cta data={sectionData.Cta?.variants?.TravelCta1} tone="tint" />
     </main>
   );

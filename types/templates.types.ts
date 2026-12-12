@@ -166,12 +166,6 @@ export interface HeroSlide {
   imageAlt: string;
 }
 
-export interface SearchField {
-  label: string;
-  placeholder?: string;
-  icon: string;
-}
-
 export interface HeroData {
   label: string;
   slides: HeroSlide[];
@@ -180,16 +174,6 @@ export interface HeroData {
   previousLabel: string;
   nextLabel: string;
   showLabel: string;
-  search: {
-    label: string;
-    destination: SearchField;
-    tourType: SearchField;
-    date: SearchField;
-    guests: SearchField;
-    guestOptions: string[];
-    buttonText: string;
-    buttonUrl: string;
-  };
 }
 
 export interface PaginationData {
@@ -256,14 +240,13 @@ export interface ExperienceItem {
   image: string;
   imageAlt: string;
   tours: number;
-  points: string[];
   url: string;
 }
 
 export interface ExperiencesData extends HeadingData {
   toursLabel: string;
   linkText: string;
-  items?: ExperienceItem[];
+  items: ExperienceItem[];
 }
 
 export interface StatsData {
@@ -297,8 +280,6 @@ export interface TestimonialItem {
 export interface TestimonialsData extends HeadingData {
   previousLabel: string;
   nextLabel: string;
-  rating: number;
-  ratingText: string;
   items: TestimonialItem[];
 }
 
@@ -371,8 +352,6 @@ export interface TourDetailData {
   category: string;
   title: string;
   location: string;
-  rating: number;
-  reviewsText: string;
   gallery: { id: string; image: string; imageAlt: string }[];
   facts: FactItem[];
   overview: {
@@ -382,17 +361,7 @@ export interface TourDetailData {
   };
   itinerary: {
     title: string;
-    mealsLabel: string;
-    stayLabel: string;
     items: { id: string; day: string; title: string; text: string; meals: string; stay: string }[];
-  };
-  included: {
-    title: string;
-    items: string[];
-  };
-  excluded: {
-    title: string;
-    items: string[];
   };
   booking: {
     fromLabel: string;
@@ -402,7 +371,8 @@ export interface TourDetailData {
     perPersonLabel: string;
     saveLabel: string;
     points: { id: string; icon: string; text: string }[];
-    button: ButtonData;
+    buttonText: string;
+    buttonUrl: string;
     note: string;
     help: {
       icon: string;
@@ -454,10 +424,6 @@ export interface ServiceOverviewData {
   };
 }
 
-export interface ServiceIncludesData extends HeadingData {
-  items: IconCardItem[];
-}
-
 export interface RelatedServicesData extends HeadingData {
   detailsText: string;
   serviceIds: string[];
@@ -479,29 +445,21 @@ export interface HotelItem {
   name: string;
   location: string;
   type: string;
-  typeLabel: string;
-  stars: number;
-  rating: number;
-  reviews: number;
   image: string;
   imageAlt: string;
   amenities: { id: string; icon: string; label: string }[];
   price: number;
-  url: string;
 }
 
 export interface HotelsData extends HeadingData {
-  /** the hotels page's pills by kind of stay */
   filterLabel?: string;
   allLabel?: string;
   filters?: OptionItem[];
   nightLabel: string;
   fromLabel: string;
-  reviewsLabel: string;
   currency: string;
-  /** each card's "Enquire" button */
   buttonText: string;
-  /** the home page's button to every hotel */
+  buttonUrl: string;
   moreText?: string;
   moreUrl?: string;
   items?: HotelItem[];
@@ -518,11 +476,9 @@ export interface GalleryItem {
 }
 
 export interface GalleryData extends HeadingData {
-  /** the gallery page's pills by kind of place */
   filterLabel?: string;
   allLabel?: string;
   filters?: OptionItem[];
-  /** the home page's button to the full gallery */
   buttonText?: string;
   buttonUrl?: string;
   openLabel: string;
@@ -649,12 +605,6 @@ export interface OpeningsData extends HeadingData {
   items: { id: string; title: string; team: string; location: string; type: string; text: string }[];
 }
 
-export interface TravelTipsData extends HeadingData {
-  image: string;
-  imageAlt: string;
-  tabs: { id: string; icon: string; label: string; title: string; text: string; items: string[] }[];
-}
-
 export interface LegalItem {
   id: string;
   title: string;
@@ -678,7 +628,7 @@ export interface VoyaraSections {
   Tours?: { variants?: { TravelTours1?: ToursData; TravelTours2?: ToursData; TravelTours3?: ToursData } };
   Stats?: { variants?: { TravelStats1?: StatsData } };
   Why?: { variants?: { TravelWhy1?: WhyData } };
-  Experiences?: { variants?: { TravelExperiences1?: ExperiencesData; TravelExperiences2?: ExperiencesData } };
+  Experiences?: { variants?: { TravelExperiences1?: ExperiencesData } };
   Testimonials?: { variants?: { TravelTestimonials1?: TestimonialsData } };
   Reviews?: { variants?: { TravelReviews1?: ReviewsData } };
   Blogs?: { variants?: { TravelBlogs1?: BlogsData; TravelBlogs2?: BlogsData } };
@@ -690,7 +640,6 @@ export interface VoyaraSections {
   Services?: { variants?: { TravelServices1?: ServicesData } };
   Process?: { variants?: { TravelProcess1?: ProcessData } };
   ServiceOverview?: { variants?: { TravelServiceOverview1?: ServiceOverviewData } };
-  ServiceIncludes?: { variants?: { TravelServiceIncludes1?: ServiceIncludesData } };
   RelatedServices?: { variants?: { TravelRelatedServices1?: RelatedServicesData } };
   Newsletter?: { variants?: { TravelNewsletter1?: NewsletterData } };
   Hotels?: { variants?: { TravelHotels1?: HotelsData; TravelHotels2?: HotelsData } };
@@ -703,7 +652,6 @@ export interface VoyaraSections {
   Booking?: { variants?: { TravelBooking1?: BookingData } };
   Promises?: { variants?: { TravelPromises1?: PromisesData } };
   Openings?: { variants?: { TravelOpenings1?: OpeningsData } };
-  TravelTips?: { variants?: { TravelTravelTips1?: TravelTipsData } };
   LegalContent?: { variants?: { TravelLegal1?: LegalData; TravelLegal2?: LegalData; TravelLegal3?: LegalData } };
   Sitemap?: { variants?: { TravelSitemap1?: SitemapData } };
   NotFound?: { variants?: { TravelNotFound1?: NotFoundData } };
@@ -719,7 +667,6 @@ export interface CommonData {
   tourDetailBreadcrumb: BreadcrumbData;
   servicesBreadcrumb: BreadcrumbData;
   serviceDetailBreadcrumb: BreadcrumbData;
-  experiencesBreadcrumb: BreadcrumbData;
   hotelsBreadcrumb: BreadcrumbData;
   galleryBreadcrumb: BreadcrumbData;
   teamBreadcrumb: BreadcrumbData;
@@ -731,7 +678,6 @@ export interface CommonData {
   bookNowBreadcrumb: BreadcrumbData;
   howItWorksBreadcrumb: BreadcrumbData;
   careersBreadcrumb: BreadcrumbData;
-  travelGuideBreadcrumb: BreadcrumbData;
   privacyPolicyBreadcrumb: BreadcrumbData;
   termsAndConditionsBreadcrumb: BreadcrumbData;
   cancellationPolicyBreadcrumb: BreadcrumbData;

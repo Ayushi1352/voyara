@@ -167,8 +167,8 @@ export const TourDetail = ({ data }: Props) => {
                   </li>
                 ))}
               </ul>
-              <Link href={book.button.url} className={`${buttonClass} ${buttonSize} mt-6 w-full lg:mt-[3.2rem]`}>
-                {book.button.text}
+              <Link href={book.buttonUrl} className={`${buttonClass} ${buttonSize} mt-6 w-full lg:mt-[3.2rem]`}>
+                {book.buttonText}
                 <Icon name="PiArrowRightBold" className={`${buttonArrow} size-4 lg:size-[1.4rem]`} />
               </Link>
               <p className="mt-4 flex items-start gap-2 font-sans text-[0.8rem] leading-[1.55] text-[var(--color-text-soft)] lg:mt-[2rem] lg:gap-[0.8rem] lg:text-[1.1rem]">

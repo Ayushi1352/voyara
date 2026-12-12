@@ -19,7 +19,7 @@ type Props = {
 export const titleSize = "text-[length:clamp(min(calc((100vw_-_2rem)/10.8),1.85rem),7.4vw,2.35rem)] leading-[1.12] md:text-[2.7rem] lg:text-[4.2rem] lg:leading-[1.1]";
 
 /** Size of the text under a title */
-export const introSize = "text-[0.98rem] leading-[1.7] lg:text-[1.3rem] lg:leading-[2.2rem]";
+const introSize = "text-[0.98rem] leading-[1.7] lg:text-[1.3rem] lg:leading-[2.2rem]";
 
 /**
  * A section's label, its serif title (the highlighted words in copper italics) and the text under it, on the left or

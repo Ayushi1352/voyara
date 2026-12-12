@@ -164,24 +164,6 @@
         }
       ]
     },
-    "experiencesBreadcrumb": {
-      "title": "Travel Experiences",
-      "seo": {
-        "title": "Travel Experiences",
-        "description": "Spiritual journeys, adventures, family holidays, safaris, culture trips and luxury escapes: find the kind of journey that fits you."
-      },
-      "paths": [
-        {
-          "id": "home",
-          "label": "Home",
-          "url": "/"
-        },
-        {
-          "id": "experiences",
-          "label": "Travel Experiences"
-        }
-      ]
-    },
     "hotelsBreadcrumb": {
       "title": "Hotels & Stays",
       "seo": {
@@ -382,24 +364,6 @@
         {
           "id": "careers",
           "label": "Careers"
-        }
-      ]
-    },
-    "travelGuideBreadcrumb": {
-      "title": "Travel Guide",
-      "seo": {
-        "title": "Travel Guide",
-        "description": "Practical advice before you fly: packing, visas and documents, money, health and safety, and local customs."
-      },
-      "paths": [
-        {
-          "id": "home",
-          "label": "Home",
-          "url": "/"
-        },
-        {
-          "id": "travel-guide",
-          "label": "Travel Guide"
         }
       ]
     },
@@ -731,38 +695,7 @@
               },
               "previousLabel": "Previous slide",
               "nextLabel": "Next slide",
-              "showLabel": "Show slide {number}",
-              "search": {
-                "label": "Find a tour",
-                "destination": {
-                  "label": "Where to",
-                  "placeholder": "Any destination",
-                  "icon": "PiMapPin"
-                },
-                "tourType": {
-                  "label": "Kind of tour",
-                  "placeholder": "Any kind",
-                  "icon": "PiCompass"
-                },
-                "date": {
-                  "label": "When",
-                  "placeholder": "Pick the month you want to travel",
-                  "icon": "PiCalendarBlank"
-                },
-                "guests": {
-                  "label": "Travellers",
-                  "icon": "PiUsersThree"
-                },
-                "guestOptions": [
-                  "1 traveller",
-                  "2 travellers",
-                  "3 travellers",
-                  "4 travellers",
-                  "5+ travellers"
-                ],
-                "buttonText": "Search",
-                "buttonUrl": "/tours"
-              }
+              "showLabel": "Show slide {number}"
             }
           }
         },
@@ -1087,12 +1020,6 @@
                   "image": "/images/experiences/spiritual.webp",
                   "imageAlt": "Spiritual Journeys with Voyara",
                   "tours": 22,
-                  "points": [
-                    "Darshan and puja arranged",
-                    "Stays close to the temples",
-                    "Gentle, unhurried pacing",
-                    "Local priests and guides"
-                  ],
                   "url": "/tours"
                 },
                 {
@@ -1103,12 +1030,6 @@
                   "image": "/images/experiences/adventure.webp",
                   "imageAlt": "Adventure with Voyara",
                   "tours": 32,
-                  "points": [
-                    "Certified guides",
-                    "Safety gear included",
-                    "Small groups only",
-                    "Rest days built in"
-                  ],
                   "url": "/tours"
                 },
                 {
@@ -1119,12 +1040,6 @@
                   "image": "/images/experiences/family.webp",
                   "imageAlt": "Family Holidays with Voyara",
                   "tours": 28,
-                  "points": [
-                    "Kid-friendly hotels",
-                    "Shorter travel days",
-                    "Activities for all ages",
-                    "Doctor on call"
-                  ],
                   "url": "/tours"
                 },
                 {
@@ -1135,12 +1050,6 @@
                   "image": "/images/experiences/wildlife.webp",
                   "imageAlt": "Wildlife & Safari with Voyara",
                   "tours": 14,
-                  "points": [
-                    "Expert naturalists",
-                    "Small safari vehicles",
-                    "Camps inside the parks",
-                    "Best seasons only"
-                  ],
                   "url": "/tours"
                 },
                 {
@@ -1151,12 +1060,6 @@
                   "image": "/images/experiences/culture.webp",
                   "imageAlt": "Culture & Heritage with Voyara",
                   "tours": 26,
-                  "points": [
-                    "Historian-led walks",
-                    "Heritage hotels",
-                    "Cooking with locals",
-                    "Craft village visits"
-                  ],
                   "url": "/tours"
                 },
                 {
@@ -1167,23 +1070,9 @@
                   "image": "/images/experiences/luxury.webp",
                   "imageAlt": "Luxury Escapes with Voyara",
                   "tours": 19,
-                  "points": [
-                    "Five-star stays",
-                    "Private chauffeurs",
-                    "Butler and concierge",
-                    "Exclusive experiences"
-                  ],
                   "url": "/tours"
                 }
               ]
-            },
-            "TravelExperiences2": {
-              "label": "Travel experiences",
-              "title": "Every traveller is",
-              "titleHighlight": "a little different",
-              "text": "Tell us how you like to travel and we match you with the specialist and the trips that fit.",
-              "toursLabel": "{count} tours",
-              "linkText": "See tours"
             }
           }
         },
@@ -1195,8 +1084,6 @@
               "titleHighlight": "still talk about",
               "previousLabel": "Previous review",
               "nextLabel": "Next review",
-              "rating": 4.9,
-              "ratingText": "Average from 3,200+ verified reviews",
               "items": [
                 {
                   "id": "review-1",
@@ -1867,8 +1754,6 @@
               "category": "Luxury Escapes",
               "title": "Swiss Alps & Lakes Escape",
               "location": "Lucerne, Interlaken & Zermatt, Switzerland",
-              "rating": 4.9,
-              "reviewsText": "214 traveller reviews",
               "gallery": [
                 {
                   "id": "castle",
@@ -1936,8 +1821,6 @@
               },
               "itinerary": {
                 "title": "Day by day",
-                "mealsLabel": "Meals",
-                "stayLabel": "Stay",
                 "items": [
                   {
                     "id": "d1",
@@ -2005,27 +1888,6 @@
                   }
                 ]
               },
-              "included": {
-                "title": "What is included",
-                "items": [
-                  "7 nights in 4 and 5-star hotels",
-                  "Daily breakfast, 2 lunches, 3 dinners",
-                  "Swiss Travel Pass, first class",
-                  "Glacier Express and Jungfraujoch tickets",
-                  "Private airport transfers",
-                  "24/7 Voyara support"
-                ]
-              },
-              "excluded": {
-                "title": "Not included",
-                "items": [
-                  "International flights",
-                  "Swiss visa fees",
-                  "Travel insurance",
-                  "Lunches and dinners not listed",
-                  "Tips and personal expenses"
-                ]
-              },
               "booking": {
                 "fromLabel": "From",
                 "currency": "₹",
@@ -2050,10 +1912,8 @@
                     "text": "Free date change, up to 30 days before"
                   }
                 ],
-                "button": {
-                  "text": "Book This Tour",
-                  "url": "/book-your-tour"
-                },
+                "buttonText": "Book This Tour",
+                "buttonUrl": "/book-your-tour",
                 "note": "No payment now. We hold your place for 48 hours while you decide.",
                 "help": {
                   "icon": "PiPhoneCall",
@@ -2234,53 +2094,6 @@
             }
           }
         },
-        "ServiceIncludes": {
-          "variants": {
-            "TravelServiceIncludes1": {
-              "label": "What you get",
-              "title": "Included with",
-              "titleHighlight": "every booking",
-              "items": [
-                {
-                  "id": "compare",
-                  "icon": "PiMagnifyingGlass",
-                  "title": "Honest comparison",
-                  "text": "Direct and connecting options side by side, with the real total price."
-                },
-                {
-                  "id": "seats",
-                  "icon": "PiArmchair",
-                  "title": "Seats and meals",
-                  "text": "Window or aisle, extra legroom and special meals booked in advance."
-                },
-                {
-                  "id": "baggage",
-                  "icon": "PiSuitcaseRolling",
-                  "title": "Baggage sorted",
-                  "text": "Clear allowances and extra bags added before you reach the airport."
-                },
-                {
-                  "id": "checkin",
-                  "icon": "PiTicket",
-                  "title": "Check-in done",
-                  "text": "Boarding passes sent to your phone the moment check-in opens."
-                },
-                {
-                  "id": "changes",
-                  "icon": "PiArrowsClockwise",
-                  "title": "Changes handled",
-                  "text": "Date changes and cancellations managed with the airline for you."
-                },
-                {
-                  "id": "alerts",
-                  "icon": "PiBellRinging",
-                  "title": "Flight alerts",
-                  "text": "Delays and gate changes sent to you and your family on WhatsApp."
-                }
-              ]
-            }
-          }
-        },
         "RelatedServices": {
           "variants": {
             "TravelRelatedServices1": {
@@ -2347,19 +2160,15 @@
               ],
               "nightLabel": "/ night",
               "fromLabel": "From",
-              "reviewsLabel": "({count})",
               "currency": "₹",
               "buttonText": "Contact Us",
+              "buttonUrl": "/contact-us",
               "items": [
                 {
                   "id": "overwater-villa",
                   "name": "Azure Lagoon Overwater Villas",
                   "location": "South Malé Atoll, Maldives",
                   "type": "villa",
-                  "typeLabel": "Villa",
-                  "stars": 5,
-                  "rating": 4.9,
-                  "reviews": 612,
                   "image": "/images/hotels/overwater-villa.webp",
                   "imageAlt": "Overwater villas with steps into a lagoon",
                   "amenities": [
@@ -2379,18 +2188,13 @@
                       "label": "All inclusive"
                     }
                   ],
-                  "price": 48500,
-                  "url": "/book-your-tour"
+                  "price": 48500
                 },
                 {
                   "id": "forest-chalet",
                   "name": "Pine Ridge Alpine Lodge",
                   "location": "Grindelwald, Switzerland",
                   "type": "lodge",
-                  "typeLabel": "Lodge",
-                  "stars": 4,
-                  "rating": 4.8,
-                  "reviews": 288,
                   "image": "/images/hotels/forest-chalet.webp",
                   "imageAlt": "A wooden chalet among pine trees in the Alps",
                   "amenities": [
@@ -2410,18 +2214,13 @@
                       "label": "Breakfast"
                     }
                   ],
-                  "price": 32900,
-                  "url": "/book-your-tour"
+                  "price": 32900
                 },
                 {
                   "id": "desert-camp",
                   "name": "Thar Dunes Luxury Camp",
                   "location": "Jaisalmer, Rajasthan",
                   "type": "camp",
-                  "typeLabel": "Camp",
-                  "stars": 4,
-                  "rating": 4.7,
-                  "reviews": 341,
                   "image": "/images/hotels/desert-camp.webp",
                   "imageAlt": "Luxury tents among sand dunes at dusk",
                   "amenities": [
@@ -2441,18 +2240,13 @@
                       "label": "Camel safari"
                     }
                   ],
-                  "price": 14500,
-                  "url": "/book-your-tour"
+                  "price": 14500
                 },
                 {
                   "id": "heritage-palace",
                   "name": "Lake Palace Heritage Hotel",
                   "location": "Udaipur, Rajasthan",
                   "type": "heritage",
-                  "typeLabel": "Heritage",
-                  "stars": 5,
-                  "rating": 4.9,
-                  "reviews": 527,
                   "image": "/images/hotels/heritage-palace.webp",
                   "imageAlt": "A white palace hotel on a lake in Udaipur",
                   "amenities": [
@@ -2472,18 +2266,13 @@
                       "label": "Free Wi-Fi"
                     }
                   ],
-                  "price": 38900,
-                  "url": "/book-your-tour"
+                  "price": 38900
                 },
                 {
                   "id": "palm-pool-resort",
                   "name": "Ubud Palms Jungle Resort",
                   "location": "Ubud, Bali",
                   "type": "resort",
-                  "typeLabel": "Resort",
-                  "stars": 5,
-                  "rating": 4.8,
-                  "reviews": 704,
                   "image": "/images/hotels/palm-pool-resort.webp",
                   "imageAlt": "An infinity pool among palm trees in Bali",
                   "amenities": [
@@ -2503,18 +2292,13 @@
                       "label": "Breakfast"
                     }
                   ],
-                  "price": 21900,
-                  "url": "/book-your-tour"
+                  "price": 21900
                 },
                 {
                   "id": "beach-villa",
                   "name": "Andaman Sands Beach Villas",
                   "location": "Kata Beach, Phuket",
                   "type": "villa",
-                  "typeLabel": "Villa",
-                  "stars": 4,
-                  "rating": 4.7,
-                  "reviews": 396,
                   "image": "/images/hotels/beach-villa.webp",
                   "imageAlt": "A beach villa with a pool facing the sea in Phuket",
                   "amenities": [
@@ -2534,8 +2318,7 @@
                       "label": "Free Wi-Fi"
                     }
                   ],
-                  "price": 18900,
-                  "url": "/book-your-tour"
+                  "price": 18900
                 }
               ]
             },
@@ -2546,9 +2329,9 @@
               "text": "Overwater villas, heritage palaces and quiet lodges, each one visited by our team before we book it for you.",
               "nightLabel": "/ night",
               "fromLabel": "From",
-              "reviewsLabel": "({count})",
               "currency": "₹",
               "buttonText": "Contact Us",
+              "buttonUrl": "/contact-us",
               "moreText": "View All Hotels",
               "moreUrl": "/hotels"
             }
@@ -3058,95 +2841,6 @@
             }
           }
         },
-        "TravelTips": {
-          "variants": {
-            "TravelTravelTips1": {
-              "label": "Before you fly",
-              "title": "A short guide to",
-              "titleHighlight": "travelling well",
-              "text": "The advice our experts give every traveller, gathered by topic.",
-              "image": "/images/common/map-and-glasses.webp",
-              "imageAlt": "A paper map with sunglasses and a notebook",
-              "tabs": [
-                {
-                  "id": "packing",
-                  "icon": "PiSuitcaseRolling",
-                  "label": "Packing",
-                  "title": "Pack light, pack smart",
-                  "text": "A carry-on and a day bag are enough for most trips of up to two weeks if you plan outfits rather than items.",
-                  "items": [
-                    "Two colours that go together",
-                    "Layers instead of thick jackets",
-                    "One pair of walking shoes",
-                    "Toiletries in one clear pouch",
-                    "A copy of every document",
-                    "A light scarf or shawl"
-                  ]
-                },
-                {
-                  "id": "documents",
-                  "icon": "PiIdentificationCard",
-                  "label": "Visas & Documents",
-                  "title": "Papers in order",
-                  "text": "Most problems at the airport come from documents. Check these at least six weeks before you fly.",
-                  "items": [
-                    "Passport valid 6 months after return",
-                    "Visa approved and printed",
-                    "Return ticket and hotel bookings",
-                    "Travel insurance certificate",
-                    "Two passport photos",
-                    "Emergency contacts written down"
-                  ]
-                },
-                {
-                  "id": "money",
-                  "icon": "PiCurrencyCircleDollar",
-                  "label": "Money",
-                  "title": "Spend without stress",
-                  "text": "Carry a mix of payment options and tell your bank about your trip before you leave.",
-                  "items": [
-                    "A forex card in local currency",
-                    "One credit card as backup",
-                    "Some cash for the first day",
-                    "Bank told about travel dates",
-                    "Know the local tipping custom",
-                    "Keep cards in two places"
-                  ]
-                },
-                {
-                  "id": "health",
-                  "icon": "PiFirstAidKit",
-                  "label": "Health & Safety",
-                  "title": "Stay well on the road",
-                  "text": "A little preparation keeps small problems small, especially on long flights and in hot climates.",
-                  "items": [
-                    "Vaccines checked with a doctor",
-                    "Medicines in their boxes",
-                    "A small first aid kit",
-                    "Water bottle with a filter",
-                    "Sunscreen and insect repellent",
-                    "Insurance helpline saved"
-                  ]
-                },
-                {
-                  "id": "etiquette",
-                  "icon": "PiHandshake",
-                  "label": "Local Customs",
-                  "title": "Travel as a good guest",
-                  "text": "Learning a few customs opens doors, and local people notice and appreciate the effort.",
-                  "items": [
-                    "Learn hello and thank you",
-                    "Dress modestly at temples",
-                    "Ask before taking portraits",
-                    "Respect quiet hours",
-                    "Buy from local makers",
-                    "Leave places as you found them"
-                  ]
-                }
-              ]
-            }
-          }
-        },
         "LegalContent": {
           "variants": {
             "TravelLegal1": {
@@ -3570,10 +3264,6 @@
                   "component": "TravelTeam1"
                 },
                 {
-                  "key": "Testimonials",
-                  "component": "TravelTestimonials1"
-                },
-                {
                   "key": "Cta",
                   "component": "TravelCta1"
                 }
@@ -3610,14 +3300,6 @@
                   "component": "TravelServices1"
                 },
                 {
-                  "key": "Process",
-                  "component": "TravelProcess1"
-                },
-                {
-                  "key": "Why",
-                  "component": "TravelWhy1"
-                },
-                {
                   "key": "Cta",
                   "component": "TravelCta1"
                 }
@@ -3630,24 +3312,8 @@
                   "component": "TravelServiceOverview1"
                 },
                 {
-                  "key": "ServiceIncludes",
-                  "component": "TravelServiceIncludes1"
-                },
-                {
                   "key": "RelatedServices",
                   "component": "TravelRelatedServices1"
-                }
-              ]
-            },
-            "experiences": {
-              "components": [
-                {
-                  "key": "Experiences",
-                  "component": "TravelExperiences2"
-                },
-                {
-                  "key": "Testimonials",
-                  "component": "TravelTestimonials1"
                 }
               ]
             },
@@ -3792,22 +3458,6 @@
                 {
                   "key": "Cta",
                   "component": "TravelCta1"
-                }
-              ]
-            },
-            "travel-guide": {
-              "components": [
-                {
-                  "key": "TravelTips",
-                  "component": "TravelTravelTips1"
-                },
-                {
-                  "key": "Blogs",
-                  "component": "TravelBlogs2"
-                },
-                {
-                  "key": "Newsletter",
-                  "component": "TravelNewsletter1"
                 }
               ]
             },
